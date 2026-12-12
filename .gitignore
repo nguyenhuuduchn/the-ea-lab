@@ -1,0 +1,4 @@
+__pycache__/
+.venv/
+# Broker price data: export it from your own terminal
+data/m1/
