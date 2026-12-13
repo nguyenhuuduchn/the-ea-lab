@@ -1,2 +1,2 @@
 tag,symbol,leverage,positions,baskets,profit_factor,net_profit,equity_dd_pct,blown_flag,last_tick
-grid_2021,EURUSD,500,261,72,0.748,-11380.49,106.09,false,2023.02.01 20:00
+grid_2021,EURUSD,500,257,72,0.760,-10427.85,101.49,false,2023.02.01 19:42
