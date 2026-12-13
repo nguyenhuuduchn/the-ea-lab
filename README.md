@@ -57,15 +57,54 @@ Two variants were run on the locked years, decided before opening them: the mart
 
 In the last row the same basket (sold at 0.98472 on 4 Nov 2022) ended both accounts. Near misses of a target and the swap charged by the tester change the path before it.
 
+## F03: order block
+
+Three definitions, buy side (sell is the mirror). **Loose:** a down candle, then an up candle that closes above its high with a body of at least 1.5 x the 20-bar average. **Structure:** a close above a swing high (5 bars on each side); the block is the last down candle at or before the low of that move. **Strict:** structure + a fair value gap of at least 0.3 x ATR(14) in the move + a sweep of the previous swing low.
+
+Limit order at the near edge of the block, stop at the low of the move, target 2R, 1% risk. Skipped if the stop is under 0.5 x ATR(14). Cancelled after 96 bars or by a newer block. One trade at a time per market.
+
+| Run | Period | Trades | Profit factor |
+|---|---|---|---|
+| R1 structure, M15 | Jul 2021 - 2023 | 3,936 | 0.79 |
+| R4 R1 without spread and commission | Jul 2021 - 2023 | 3,941 | 0.96 |
+| R5 random entries, median of 100 seeds | Jul 2021 - 2023 | about 3,880 | 0.86 |
+| R6 structure, H1 (chosen) | Jul 2021 - 2023 | 1,010 | 0.98 |
+| R7 loose, M15 | Jul 2021 - 2023 | 7,839 | 0.83 |
+| R8 strict, M15 | Jul 2021 - 2023 | 974 | 0.77 |
+| R9 R1 with entry at the middle of the block | Jul 2021 - 2023 | 3,217 | 0.68 |
+| **R10 structure, H1, out-of-sample** | **2024 - 11 Dec 2026** | **1,162** | **0.95** |
+| R10 random entries, median of 100 seeds | 2024 - 11 Dec 2026 | about 1,140 | 0.95 |
+| Structure / loose / strict on M15, for comparison | 2024 - 11 Dec 2026 | 4,639 / 9,767 / 1,029 | 0.85 / 0.88 / 0.91 |
+
+The variant was chosen by a rule written before testing: highest pooled profit factor in the test years with at least 300 trades.
+
+**H4, an extra check** added after the locked years were open, not used to choose anything:
+
+| H4 | Jul 2021 - 2023 | 2024 - 11 Dec 2026 |
+|---|---|---|
+| Order block, structure | 275 trades, PF 0.98 | 296 trades, PF 0.79 |
+| Fair value gap (F01 base) | 413 trades, PF 1.09 | 486 trades, PF 0.84 |
+
+On H4 the order block scored 0.980 in the test years against 0.975 on H1, but with fewer than 300 trades.
+
+**MT5 cross-check:** `OB_EA.mq5`, H1, 2024 - 11 Dec 2026, leverage 1:500. Real ticks only from 2026, generated from M1 bars before that.
+
+| Market | Python engine | MT5 tester |
+|---|---|---|
+| EURUSD | 395 trades, PF 0.83 | 390 trades, PF 0.80 |
+| XAUUSD | 369 trades, PF 1.12 | 361 trades, PF 1.06 |
+
 ## Files
 
 - `ea/FVG_EA.mq5`: the rules as an MT5 EA
 - `research/fvg_backtest.py`: the Python engine; `test_fvg_backtest.py`: hand-worked checks
 - `ea/MM_EA.mq5`, `research/mm_backtest.py`, `research/test_mm_backtest.py`: the same for F02
+- `ea/OB_EA.mq5`, `research/ob_backtest.py`, `research/test_ob_backtest.py`: the same for F03 (the last part of the test needs price data)
 - `research/mt5_m1.py`, `research/mt5_spread.py`: export M1 bars and sample tick spreads from your own MT5 terminal (read-only)
 - `data/spread_samples.csv`: measured hourly spreads used by the engine
 - `videos/F01-ict-fair-value-gap/`: trade lists (`trades/`), the MT5 trade log (`mt5/`) and the per-seed random results
 - `videos/F02-martingale-grid-fixed/`: trade and basket lists with result summaries (`trades/`), the MT5 trade logs (`mt5/`)
+- `videos/F03-order-block/`: trade lists (`trades/`), MT5 trade logs including H4 runs of F01 and F03 (`mt5/`) and the per-seed random results
 
 ## Run it
 
@@ -81,6 +120,11 @@ python research/fvg_backtest.py XAUUSD --tag R5 --random 0.052 1.159 --seeds 100
 python research/test_mm_backtest.py
 python research/mm_backtest.py is
 python research/mm_backtest.py oos --best mart_cap4,grid_small
+python research/test_ob_backtest.py
+python research/ob_backtest.py is
+python research/ob_backtest.py random
+python research/ob_backtest.py oos --best R6
+python research/ob_backtest.py h4
 ```
 
 `mt5_m1.py` and `mt5_spread.py` have the terminal path in `TERMINAL`; change it to yours. Other brokers' data will give different numbers.
