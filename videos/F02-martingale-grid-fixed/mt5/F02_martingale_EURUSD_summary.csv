@@ -1,0 +1,2 @@
+tag,symbol,leverage,positions,baskets,profit_factor,net_profit,equity_dd_pct,blown_flag,last_tick
+martingale,EURUSD,500,83,83,0.809,-2363.35,45.78,true,2024.07.12 14:00
