@@ -88,7 +88,7 @@ The variant was chosen by a rule written before testing: highest pooled profit f
 
 On H4 the order block scored 0.980 in the test years against 0.975 on H1, but with fewer than 300 trades.
 
-**MT5 cross-check:** `OB_EA.mq5`, H1, 2024 - 11 Dec 2026, leverage 1:500. 100% real ticks, on the broker's live server. The video quotes 0.80 and 1.06, from an earlier run where ticks before 2026 were generated from M1 bars.
+**MT5 cross-check:** `OB_EA.mq5`, H1, 2024 - 11 Dec 2026, leverage 1:500. 100% real ticks, on the broker's live server.
 
 | Market | Python engine | MT5 tester |
 |---|---|---|
