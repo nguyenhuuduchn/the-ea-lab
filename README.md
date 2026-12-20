@@ -95,17 +95,51 @@ On H4 the order block scored 0.980 in the test years against 0.975 on H1, but wi
 | EURUSD | 395 trades, PF 0.83 | 392 trades, PF 0.82 |
 | XAUUSD | 369 trades, PF 1.12 | 359 trades, PF 1.08 |
 
+## F05: candle range theory (CRT) against a coin flip
+
+Rules, buy side (sell is the mirror): candle 1 is the range. Candle 2 goes below its low, closes back inside the range and does not go above its high. Buy at the open of candle 3, stop at the low of candle 2, target at the high of candle 1, 1% risk. Skipped if the stop is under 0.5 x ATR(14). One trade at a time per market.
+
+The baseline is a coin: the same signals, the same stop and target distances, but a random direction, 100 times.
+
+| Run | Period | Trades | Profit factor |
+|---|---|---|---|
+| R1 base, M15 | Jul 2021 - 2023 | 7,984 | 0.56 |
+| R4 R1 without spread and commission | Jul 2021 - 2023 | 24,600 | 0.92 |
+| R5 coin flip on R1, median of 100 seeds | Jul 2021 - 2023 | about 9,200 | 0.63 |
+| R6 base, H1 | Jul 2021 - 2023 | 5,585 | 0.78 |
+| R7 base, H4 (chosen) | Jul 2021 - 2023 | 1,251 | 0.97 |
+| R8 R1 with the target at half the range | Jul 2021 - 2023 | 8,399 | 0.37 |
+| R9 R1, candle 1 at least 1.5 x ATR(14) | Jul 2021 - 2023 | 6,029 | 0.75 |
+| **R10 base, H4, out-of-sample** | **2024 - 11 Dec 2026** | **1,634** | **0.92** |
+| R10 coin flip, median of 100 seeds | 2024 - 11 Dec 2026 | about 1,644 | 0.94 |
+| Base on M15 / H1, for comparison | 2024 - 11 Dec 2026 | 9,840 / 6,891 | 0.67 / 0.88 |
+
+R2 and R3 (by market, by session) are computed from the R1 trades. R4 has more trades because the accounts don't run out of money. The variant was chosen by the same rule as in F03. In R10, 58 of the 100 coins did as well as the pattern or better. Gold alone: 1.09 against a coin median of 1.03, 32 of 100 as good or better.
+
+Not tested: a higher-timeframe bias, fixed trading hours, entries on a smaller timeframe, or trading the pattern the other way around.
+
+**MT5 cross-check:** `CRT_EA.mq5`, H4, 2024 - 11 Dec 2026, leverage 1:500. 100% real ticks, on the broker's live server. GBPUSD was not run: the broker has real ticks for it from 2026 only.
+
+| Market | Python engine | MT5 tester |
+|---|---|---|
+| EURUSD | 562 trades, PF 0.90 | 562 trades, PF 0.90 |
+| XAUUSD | 521 trades, PF 1.09 | 524 trades, PF 1.04 |
+
+With commission charged on both sides, the MT5 numbers would be 0.87 and 1.04.
+
 ## Files
 
 - `ea/FVG_EA.mq5`: the rules as an MT5 EA
 - `research/fvg_backtest.py`: the Python engine; `test_fvg_backtest.py`: hand-worked checks
 - `ea/MM_EA.mq5`, `research/mm_backtest.py`, `research/test_mm_backtest.py`: the same for F02
 - `ea/OB_EA.mq5`, `research/ob_backtest.py`, `research/test_ob_backtest.py`: the same for F03 (the last part of the test needs price data)
+- `ea/CRT_EA.mq5`, `research/crt_backtest.py`, `research/test_crt_backtest.py`: the same for F05
 - `research/mt5_m1.py`, `research/mt5_spread.py`: export M1 bars and sample tick spreads from your own MT5 terminal (read-only)
 - `data/spread_samples.csv`: measured hourly spreads used by the engine
 - `videos/F01-ict-fair-value-gap/`: trade lists (`trades/`), the MT5 trade log (`mt5/`) and the per-seed random results
 - `videos/F02-martingale-grid-fixed/`: trade and basket lists with result summaries (`trades/`), the MT5 trade logs (`mt5/`)
 - `videos/F03-order-block/`: trade lists (`trades/`), MT5 trade logs including H4 runs of F01 and F03 (`mt5/`; the H4 runs use generated ticks before 2026) and the per-seed random results
+- `videos/F05-candle-range-theory/`: trade lists with result summaries (`trades/`; `OOS_` is 2024 - 2026, `nocost` is the base run without costs), the MT5 trade logs (`mt5/`) and the profit factor of every coin
 
 ## Run it
 
@@ -126,6 +160,9 @@ python research/ob_backtest.py is
 python research/ob_backtest.py random
 python research/ob_backtest.py oos --best R6
 python research/ob_backtest.py h4
+python research/test_crt_backtest.py
+python research/crt_backtest.py is
+python research/crt_backtest.py oos --best R7
 ```
 
 `mt5_m1.py` and `mt5_spread.py` have the terminal path in `TERMINAL`; change it to yours. Other brokers' data will give different numbers.
