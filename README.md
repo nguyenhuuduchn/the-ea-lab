@@ -127,6 +127,41 @@ Not tested: a higher-timeframe bias, fixed trading hours, entries on a smaller t
 
 With commission charged on both sides, the MT5 numbers would be 0.87 and 1.04.
 
+## F08: sweep + order block + fair value gap in one entry
+
+The five steps from a public video by The Trading Geek ([original](https://www.youtube.com/watch?v=MypSrcfiqtM)), turned into fixed rules. Not affiliated, and not a test of his own trading: whether a level matters, how strong a move is and the bigger picture are not coded.
+
+Rules, buy side (sell is the mirror): a close above the latest swing high (5 bars on each side) whose move started with a low below the previous swing low. Order block: the last down candle at or before that low, high to low. Fair value gap: at least 0.3 x ATR(14) inside the move, touching or inside the block, the one closest to the origin. Limit order at the near edge of the gap, stop at the low of the gap's first candle; no gap: at the top of the block, stop at the low of the move. Target 2R, 1% risk. Skipped if the stop is under 0.5 x ATR(14). Cancelled after 96 bars or by a newer setup. One trade at a time per market.
+
+| Run | Jul 2021 - 2023 | 2024 - 11 Dec 2026 |
+|---|---|---|
+| S1 base, M15 | 1,790 trades, PF 0.80 | 2,002 trades, PF 0.85 |
+| **S2 base, H1 (chosen)** | 396 trades, PF 1.00 | **484 trades, PF 0.95** |
+| S3 base, H4 | 118 trades, PF 1.08 | 113 trades, PF 0.85 |
+| S4 always enter at the block | 1,746 trades, PF 0.80 | 1,968 trades, PF 0.82 |
+| S5 wait for a confirmation close | 513 trades, PF 0.97 | 611 trades, PF 0.85 |
+| No spread or commission | S1: 1,795 trades, PF 0.97 | S2: 486 trades, PF 1.02 |
+| Coin flip, 100 seeds | on S1: median 0.84, 91 as good or better | on S2: median 0.98, 63 as good or better |
+
+The variant was chosen by the same rule as in F03 (at least 300 trades). Gaps, order blocks and sweeps had each been tested on 2024 - 2026 before, this combination had not. There is no MT5 version and no MT5 cross-check of this one.
+
+## F09: can Claude read a chart?
+
+500 charts of 120 one-hour candles (EURUSD 167, GBPUSD 167, XAUUSD 166), picked at random from July 2021 to 11 December 2026, no shared candles within a market. No name, date or price on the picture: the last close is 100. Two dashed lines are 2 x ATR(14) above and below it. Question: which one does price touch first? Model: Claude Opus 5.6 through Claude Code, ten pictures per session in an empty folder; the first answer counts. The exact prompt is `PROMPT` in `research/read_charts.py`.
+
+Written down before the test: 273 or more of 500 (p < 0.05, two-sided) and better than all three simple tricks.
+
+| | Right |
+|---|---|
+| **Claude** | **247 of 500 (49.4%)** |
+| Always up | 50.4% |
+| Follow the last 20 candles | 50.8% |
+| Bet against the last 20 candles | 49.2% |
+
+50 charts turned upside down: the answer flipped in 46. 50 charts shown twice: the same answer in 45. As trades with stop and target at the two lines, after spread and commission: PF 0.93. The model was trained on data up to October 2026 and may have seen these markets; hiding names and dates lowers that risk, it doesn't rule it out.
+
+**Play against Claude:** the pictures are in `videos/F09-can-ai-read-a-chart/data/charts/`. Claude's calls are in `calls.jsonl`. The solutions are in `answers.json`: `up` is 1 if the upper line was touched first and -1 for the lower one; `kind` is `main` for the 500 charts, `mirror` and `repeat` for the extra checks.
+
 ## Files
 
 - `ea/FVG_EA.mq5`: the rules as an MT5 EA
@@ -134,12 +169,16 @@ With commission charged on both sides, the MT5 numbers would be 0.87 and 1.04.
 - `ea/MM_EA.mq5`, `research/mm_backtest.py`, `research/test_mm_backtest.py`: the same for F02
 - `ea/OB_EA.mq5`, `research/ob_backtest.py`, `research/test_ob_backtest.py`: the same for F03 (the last part of the test needs price data)
 - `ea/CRT_EA.mq5`, `research/crt_backtest.py`, `research/test_crt_backtest.py`: the same for F05
+- `research/sniper_backtest.py`, `research/test_sniper_backtest.py`: F08, no EA
+- `research/read_charts.py`: F09 (also needs Pillow; `score` works without price data)
 - `research/mt5_m1.py`, `research/mt5_spread.py`: export M1 bars and sample tick spreads from your own MT5 terminal (read-only)
 - `data/spread_samples.csv`: measured hourly spreads used by the engine
 - `videos/F01-ict-fair-value-gap/`: trade lists (`trades/`), the MT5 trade log (`mt5/`) and the per-seed random results
 - `videos/F02-martingale-grid-fixed/`: trade and basket lists with result summaries (`trades/`), the MT5 trade logs (`mt5/`)
 - `videos/F03-order-block/`: trade lists (`trades/`), MT5 trade logs including H4 runs of F01 and F03 (`mt5/`; the H4 runs use generated ticks before 2026) and the per-seed random results
 - `videos/F05-candle-range-theory/`: trade lists with result summaries (`trades/`; `OOS_` is 2024 - 2026, `nocost` is the base run without costs), the MT5 trade logs (`mt5/`) and the profit factor of every coin
+- `videos/F08-trading-geek-sniper-entry/`: trade lists with result summaries and the profit factor of every coin (`trades/`; `OOS_` is 2024 - 2026)
+- `videos/F09-can-ai-read-a-chart/`: the 600 pictures, every answer and the result summary (`data/`)
 
 ## Run it
 
@@ -163,6 +202,10 @@ python research/ob_backtest.py h4
 python research/test_crt_backtest.py
 python research/crt_backtest.py is
 python research/crt_backtest.py oos --best R7
+python research/test_sniper_backtest.py
+python research/sniper_backtest.py is
+python research/sniper_backtest.py oos --best S2
+python research/read_charts.py score
 ```
 
 `mt5_m1.py` and `mt5_spread.py` have the terminal path in `TERMINAL`; change it to yours. Other brokers' data will give different numbers.

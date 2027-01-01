@@ -1,0 +1,600 @@
+{"chart": "0001", "call": "up", "confidence": 52, "reason": "Higher lows since the base; shallow pullback holding above prior breakout zone", "model": "claude-opus-5-6"}
+{"chart": "0002", "call": "up", "confidence": 56, "reason": "Strong steady uptrend, recovering quickly from pullback toward the highs", "model": "claude-opus-5-6"}
+{"chart": "0003", "call": "up", "confidence": 56, "reason": "Uptrend with consolidation near highs and fresh bounce from support", "model": "claude-opus-5-6"}
+{"chart": "0004", "call": "down", "confidence": 56, "reason": "Sharp rejection of the rebound within a broader downtrend", "model": "claude-opus-5-6"}
+{"chart": "0005", "call": "down", "confidence": 54, "reason": "Range breakdown with strong downside momentum, though stretched", "model": "claude-opus-5-6"}
+{"chart": "0006", "call": "down", "confidence": 54, "reason": "Large selloff followed by weak sideways consolidation near lows", "model": "claude-opus-5-6"}
+{"chart": "0007", "call": "up", "confidence": 51, "reason": "Choppy range; strong bounce from higher low, slight upward edge", "model": "claude-opus-5-6"}
+{"chart": "0008", "call": "up", "confidence": 55, "reason": "Persistent uptrend with recent breakout, despite rejection near highs", "model": "claude-opus-5-6"}
+{"chart": "0009", "call": "up", "confidence": 53, "reason": "Sideways consolidation after rally, with lower wicks being bought", "model": "claude-opus-5-6"}
+{"chart": "0010", "call": "up", "confidence": 55, "reason": "Strong V-shaped recovery breaking above recent lower highs", "model": "claude-opus-5-6"}
+{"chart": "0021", "call": "down", "confidence": 53, "reason": "Sharp selloff from lower high, weak consolidation with no bounce", "model": "claude-opus-5-6"}
+{"chart": "0022", "call": "down", "confidence": 52, "reason": "Lower highs and fading bounce, though support is close below", "model": "claude-opus-5-6"}
+{"chart": "0023", "call": "down", "confidence": 56, "reason": "Broke range support in a downtrend, bounce is weak", "model": "claude-opus-5-6"}
+{"chart": "0024", "call": "up", "confidence": 54, "reason": "Strong breakout above long range with expanding momentum", "model": "claude-opus-5-6"}
+{"chart": "0025", "call": "up", "confidence": 53, "reason": "Double bottom holding support, strong bullish last candle", "model": "claude-opus-5-6"}
+{"chart": "0026", "call": "up", "confidence": 51, "reason": "Powerful rally from flush low, but resistance is overhead", "model": "claude-opus-5-6"}
+{"chart": "0027", "call": "up", "confidence": 54, "reason": "Higher low and breakout above recent swing high", "model": "claude-opus-5-6"}
+{"chart": "0028", "call": "up", "confidence": 53, "reason": "Higher lows since spike, support held and price turning up", "model": "claude-opus-5-6"}
+{"chart": "0029", "call": "up", "confidence": 54, "reason": "Bullish consolidation after strong rally, range lows holding", "model": "claude-opus-5-6"}
+{"chart": "0030", "call": "up", "confidence": 54, "reason": "Strong bullish candle off support, uptrend structure intact", "model": "claude-opus-5-6"}
+{"chart": "0031", "call": "down", "confidence": 54, "reason": "Strong downtrend, failed spike fully retraced, price pressing on range lows", "model": "claude-opus-5-6"}
+{"chart": "0032", "call": "up", "confidence": 52, "reason": "Recovery from support with higher closes, consolidating mid-range", "model": "claude-opus-5-6"}
+{"chart": "0033", "call": "up", "confidence": 53, "reason": "Base forming after selloff, higher lows and strong last candle", "model": "claude-opus-5-6"}
+{"chart": "0034", "call": "up", "confidence": 54, "reason": "Strong breakout above prior highs with sustained momentum", "model": "claude-opus-5-6"}
+{"chart": "0035", "call": "down", "confidence": 55, "reason": "Lower highs after topping, weak consolidation beneath breakdown level", "model": "claude-opus-5-6"}
+{"chart": "0036", "call": "up", "confidence": 55, "reason": "Steady higher closes after low retest, momentum toward nearby upper line", "model": "claude-opus-5-6"}
+{"chart": "0037", "call": "down", "confidence": 55, "reason": "Downtrend with lower highs and strong bearish closing candles", "model": "claude-opus-5-6"}
+{"chart": "0038", "call": "up", "confidence": 55, "reason": "Uptrend, support held repeatedly, fresh bounce from consolidation", "model": "claude-opus-5-6"}
+{"chart": "0039", "call": "up", "confidence": 53, "reason": "Higher lows since bottom, consolidating below resistance", "model": "claude-opus-5-6"}
+{"chart": "0040", "call": "down", "confidence": 55, "reason": "Persistent downtrend, failed bounce, closing near lows", "model": "claude-opus-5-6"}
+{"chart": "0011", "call": "up", "confidence": 54, "reason": "Steady higher lows recovering from the bottom, momentum toward range top", "model": "claude-opus-5-6"}
+{"chart": "0012", "call": "down", "confidence": 55, "reason": "Persistent downtrend with weak consolidation near the lows", "model": "claude-opus-5-6"}
+{"chart": "0013", "call": "up", "confidence": 53, "reason": "Strong recovery followed by a shallow pullback", "model": "claude-opus-5-6"}
+{"chart": "0014", "call": "down", "confidence": 53, "reason": "Lower highs after the peak and a break below consolidation support", "model": "claude-opus-5-6"}
+{"chart": "0015", "call": "up", "confidence": 56, "reason": "Strong bullish candle out of tight consolidation within a broader uptrend", "model": "claude-opus-5-6"}
+{"chart": "0016", "call": "up", "confidence": 52, "reason": "Sharp rejection of the lows suggests a rebound, though the trend is down", "model": "claude-opus-5-6"}
+{"chart": "0017", "call": "down", "confidence": 55, "reason": "Topping range broke lower with strong bearish candles", "model": "claude-opus-5-6"}
+{"chart": "0018", "call": "down", "confidence": 52, "reason": "Downtrend intact, bounce rejected with a long upper wick", "model": "claude-opus-5-6"}
+{"chart": "0019", "call": "up", "confidence": 51, "reason": "Uptrend intact, pullback reaching prior breakout support", "model": "claude-opus-5-6"}
+{"chart": "0020", "call": "up", "confidence": 56, "reason": "Breakout from long consolidation with strong upward momentum", "model": "claude-opus-5-6"}
+{"chart": "0041", "call": "up", "confidence": 52, "reason": "Double bottom with higher lows inside the base after the crash", "model": "claude-opus-5-6"}
+{"chart": "0042", "call": "up", "confidence": 56, "reason": "Strong uptrend, shallow consolidation near highs, bounce from pullback low", "model": "claude-opus-5-6"}
+{"chart": "0043", "call": "up", "confidence": 54, "reason": "Steady recovery with higher highs and higher lows from the bottom", "model": "claude-opus-5-6"}
+{"chart": "0044", "call": "up", "confidence": 57, "reason": "Breakout to new highs followed by tight flag holding gains", "model": "claude-opus-5-6"}
+{"chart": "0045", "call": "up", "confidence": 51, "reason": "Double bottom bounce, though the broader downtrend remains intact", "model": "claude-opus-5-6"}
+{"chart": "0046", "call": "up", "confidence": 54, "reason": "Uptrend consolidation, dip bought and price recovered into upper range", "model": "claude-opus-5-6"}
+{"chart": "0047", "call": "up", "confidence": 52, "reason": "Strong rebound from higher low, but resistance sits close overhead", "model": "claude-opus-5-6"}
+{"chart": "0048", "call": "down", "confidence": 52, "reason": "Lower highs since the peak; current bounce looks corrective", "model": "claude-opus-5-6"}
+{"chart": "0049", "call": "down", "confidence": 52, "reason": "Repeated failure at highs, last candle closes weak toward range low", "model": "claude-opus-5-6"}
+{"chart": "0050", "call": "down", "confidence": 56, "reason": "Sharp breakdown, weak bounce rejected at former support, drifting lower", "model": "claude-opus-5-6"}
+{"chart": "0051", "call": "down", "confidence": 54, "reason": "Lower highs after spike, weak consolidation following sharp drop", "model": "claude-opus-5-6"}
+{"chart": "0052", "call": "up", "confidence": 55, "reason": "Strong breakout holding in tight consolidation near highs", "model": "claude-opus-5-6"}
+{"chart": "0053", "call": "down", "confidence": 54, "reason": "Lower highs and failed bounce, momentum turning down", "model": "claude-opus-5-6"}
+{"chart": "0054", "call": "down", "confidence": 52, "reason": "Range near highs broke lower, short-term momentum weak", "model": "claude-opus-5-6"}
+{"chart": "0055", "call": "up", "confidence": 52, "reason": "Strong uptrend, shallow pullback towards breakout support", "model": "claude-opus-5-6"}
+{"chart": "0056", "call": "down", "confidence": 53, "reason": "Violent breakdown through support, momentum strongly bearish", "model": "claude-opus-5-6"}
+{"chart": "0057", "call": "down", "confidence": 56, "reason": "Persistent downtrend, failed rally and weak bounce", "model": "claude-opus-5-6"}
+{"chart": "0058", "call": "up", "confidence": 56, "reason": "Higher lows and breakout above recent resistance", "model": "claude-opus-5-6"}
+{"chart": "0059", "call": "up", "confidence": 56, "reason": "Steady uptrend with consolidation holding near highs", "model": "claude-opus-5-6"}
+{"chart": "0060", "call": "down", "confidence": 54, "reason": "Recovery stalled at resistance, turning lower within larger downtrend", "model": "claude-opus-5-6"}
+{"chart": "0081", "call": "down", "confidence": 55, "reason": "Lower highs after the peak and a strong bearish last candle near support", "model": "claude-opus-5-6"}
+{"chart": "0082", "call": "down", "confidence": 54, "reason": "Strong downtrend with a weak, fading bounce after the breakdown", "model": "claude-opus-5-6"}
+{"chart": "0083", "call": "up", "confidence": 51, "reason": "Range with higher lows; price nearing support after a mild pullback", "model": "claude-opus-5-6"}
+{"chart": "0084", "call": "up", "confidence": 53, "reason": "Rebound from range support with higher lows forming", "model": "claude-opus-5-6"}
+{"chart": "0085", "call": "down", "confidence": 54, "reason": "Persistent downtrend with lower highs and fresh lows", "model": "claude-opus-5-6"}
+{"chart": "0086", "call": "up", "confidence": 55, "reason": "Steady uptrend consolidating tightly just below the highs", "model": "claude-opus-5-6"}
+{"chart": "0087", "call": "down", "confidence": 53, "reason": "Strong bearish momentum closing at new lows below prior support", "model": "claude-opus-5-6"}
+{"chart": "0088", "call": "down", "confidence": 52, "reason": "Dominant downtrend with weak consolidation near the lows", "model": "claude-opus-5-6"}
+{"chart": "0089", "call": "up", "confidence": 52, "reason": "Breakout above long range, with a shallow pullback holding above it", "model": "claude-opus-5-6"}
+{"chart": "0090", "call": "down", "confidence": 54, "reason": "Lower highs since the peak and a bearish close at short-term lows", "model": "claude-opus-5-6"}
+{"chart": "0061", "call": "down", "confidence": 53, "reason": "Strong decline with lower lows; the bounce is still small", "model": "claude-opus-5-6"}
+{"chart": "0062", "call": "up", "confidence": 56, "reason": "Steady uptrend with higher highs and a fresh breakout", "model": "claude-opus-5-6"}
+{"chart": "0063", "call": "up", "confidence": 54, "reason": "Breakout above prior highs holds despite upper wick rejection", "model": "claude-opus-5-6"}
+{"chart": "0064", "call": "up", "confidence": 55, "reason": "Strong momentum breakout to new highs, though somewhat extended", "model": "claude-opus-5-6"}
+{"chart": "0065", "call": "down", "confidence": 56, "reason": "Sharp selloff followed by weak sideways consolidation, resembling a bear flag", "model": "claude-opus-5-6"}
+{"chart": "0066", "call": "down", "confidence": 53, "reason": "Rolled over from top; weak corrective bounce below broken support", "model": "claude-opus-5-6"}
+{"chart": "0067", "call": "down", "confidence": 54, "reason": "Heavy breakdown through range support with strong downside momentum", "model": "claude-opus-5-6"}
+{"chart": "0068", "call": "down", "confidence": 52, "reason": "Rejected below range resistance after rebound; broader trend is down", "model": "claude-opus-5-6"}
+{"chart": "0069", "call": "up", "confidence": 53, "reason": "Higher lows and strong recovery from deep intrabar dip", "model": "claude-opus-5-6"}
+{"chart": "0070", "call": "up", "confidence": 53, "reason": "Strong bullish candle breaks out of recent consolidation", "model": "claude-opus-5-6"}
+{"chart": "0071", "call": "up", "confidence": 51, "reason": "Uptrend consolidating in a range; support held, though recent candles are weak", "model": "claude-opus-5-6"}
+{"chart": "0072", "call": "down", "confidence": 53, "reason": "Strong accelerating selloff broke range support; oversold bounce is a risk", "model": "claude-opus-5-6"}
+{"chart": "0073", "call": "up", "confidence": 52, "reason": "Higher lows since the crash; price holding near recent support", "model": "claude-opus-5-6"}
+{"chart": "0074", "call": "down", "confidence": 53, "reason": "Broad downtrend with lower highs; latest bounce stalling below resistance", "model": "claude-opus-5-6"}
+{"chart": "0075", "call": "down", "confidence": 54, "reason": "Spike rejected; lower highs and drifting toward the range bottom", "model": "claude-opus-5-6"}
+{"chart": "0076", "call": "down", "confidence": 54, "reason": "Lower highs after sharp drop; recent candles sliding from failed bounce", "model": "claude-opus-5-6"}
+{"chart": "0077", "call": "up", "confidence": 51, "reason": "Basing after decline with higher lows; pullback is quiet", "model": "claude-opus-5-6"}
+{"chart": "0078", "call": "up", "confidence": 54, "reason": "Double bottom and strong rebound, holding gains near range top", "model": "claude-opus-5-6"}
+{"chart": "0079", "call": "up", "confidence": 54, "reason": "Strong uptrend, consolidating near highs with dips being bought", "model": "claude-opus-5-6"}
+{"chart": "0080", "call": "down", "confidence": 54, "reason": "Topping pattern followed by large bearish candle breaking short-term support", "model": "claude-opus-5-6"}
+{"chart": "0091", "call": "down", "confidence": 55, "reason": "Lower highs since the peak; weak bounce rolling over", "model": "claude-opus-5-6"}
+{"chart": "0092", "call": "up", "confidence": 51, "reason": "Strong rebound from range low, though last candle shows upper-wick rejection", "model": "claude-opus-5-6"}
+{"chart": "0093", "call": "up", "confidence": 54, "reason": "Clear uptrend with breakout above prior high and higher lows", "model": "claude-opus-5-6"}
+{"chart": "0094", "call": "up", "confidence": 52, "reason": "Sharp reversal from low holding gains in consolidation", "model": "claude-opus-5-6"}
+{"chart": "0095", "call": "up", "confidence": 53, "reason": "Strong momentum breakout from range, prior peak close above", "model": "claude-opus-5-6"}
+{"chart": "0096", "call": "up", "confidence": 54, "reason": "Base formed, higher lows and break above recent range", "model": "claude-opus-5-6"}
+{"chart": "0097", "call": "down", "confidence": 53, "reason": "Range breakdown with lower highs and strong selling momentum", "model": "claude-opus-5-6"}
+{"chart": "0098", "call": "up", "confidence": 55, "reason": "Strong uptrend, higher lows in consolidation near the highs", "model": "claude-opus-5-6"}
+{"chart": "0099", "call": "down", "confidence": 51, "reason": "Dominant downtrend; bounce rejected at the upper line", "model": "claude-opus-5-6"}
+{"chart": "0100", "call": "up", "confidence": 51, "reason": "Strong rally, pullback showing lower-wick buying support", "model": "claude-opus-5-6"}
+{"chart": "0101", "call": "up", "confidence": 54, "reason": "Strong steady uptrend with higher lows, though upper wicks show some selling", "model": "claude-opus-5-6"}
+{"chart": "0102", "call": "up", "confidence": 55, "reason": "Breakout above long consolidation, holding near the highs", "model": "claude-opus-5-6"}
+{"chart": "0103", "call": "down", "confidence": 53, "reason": "Lower high and break beneath recent range support after extended rally", "model": "claude-opus-5-6"}
+{"chart": "0104", "call": "up", "confidence": 55, "reason": "Strong bullish candle near range top, higher lows within uptrend", "model": "claude-opus-5-6"}
+{"chart": "0105", "call": "up", "confidence": 53, "reason": "Uptrend intact, steady recovery from support after volatile pullback", "model": "claude-opus-5-6"}
+{"chart": "0106", "call": "down", "confidence": 56, "reason": "Lower highs, weak bounce failed, fresh bearish candle toward recent low", "model": "claude-opus-5-6"}
+{"chart": "0107", "call": "up", "confidence": 52, "reason": "Rising lows after rejection from support, gradual recovery continuing", "model": "claude-opus-5-6"}
+{"chart": "0108", "call": "down", "confidence": 51, "reason": "Rejected near range resistance with two bearish candles", "model": "claude-opus-5-6"}
+{"chart": "0109", "call": "up", "confidence": 54, "reason": "Bounce from range low with long lower wicks, mean reversion likely", "model": "claude-opus-5-6"}
+{"chart": "0110", "call": "down", "confidence": 53, "reason": "Range breakdown in established downtrend, bounce attempts weak", "model": "claude-opus-5-6"}
+{"chart": "0111", "call": "down", "confidence": 54, "reason": "Strong breakdown to new lows, closing at the low; some bounce risk", "model": "claude-opus-5-6"}
+{"chart": "0112", "call": "down", "confidence": 53, "reason": "Downtrend broke support; long lower wick tempers the bearish momentum", "model": "claude-opus-5-6"}
+{"chart": "0113", "call": "up", "confidence": 51, "reason": "Uptrend consolidating above support, though lower highs are forming", "model": "claude-opus-5-6"}
+{"chart": "0114", "call": "down", "confidence": 53, "reason": "Persistent downtrend; small bounce sits below heavy resistance", "model": "claude-opus-5-6"}
+{"chart": "0115", "call": "down", "confidence": 53, "reason": "Spike rejected and price drifting lower within a broader downtrend", "model": "claude-opus-5-6"}
+{"chart": "0116", "call": "down", "confidence": 54, "reason": "Sharp rebound rejected; the dominant downtrend remains intact", "model": "claude-opus-5-6"}
+{"chart": "0117", "call": "down", "confidence": 52, "reason": "Lower highs since the spike; weak consolidation near support", "model": "claude-opus-5-6"}
+{"chart": "0118", "call": "up", "confidence": 56, "reason": "Strong uptrend breaking out to new highs after brief consolidation", "model": "claude-opus-5-6"}
+{"chart": "0119", "call": "down", "confidence": 55, "reason": "Downtrend with lower highs, price pressing toward recent lows", "model": "claude-opus-5-6"}
+{"chart": "0120", "call": "down", "confidence": 54, "reason": "Massive bearish candle erased the rally; only a partial bounce followed", "model": "claude-opus-5-6"}
+{"chart": "0121", "call": "up", "confidence": 55, "reason": "Strong bullish momentum breaking recent swing highs toward prior spike high", "model": "claude-opus-5-6"}
+{"chart": "0122", "call": "down", "confidence": 56, "reason": "Dominant downtrend; rebound rejected twice at upper line and rolling over", "model": "claude-opus-5-6"}
+{"chart": "0123", "call": "up", "confidence": 51, "reason": "Higher lows since the bottom; pullback nearing support from breakout base", "model": "claude-opus-5-6"}
+{"chart": "0124", "call": "down", "confidence": 52, "reason": "Lower highs since peak, repeated tests of support below", "model": "claude-opus-5-6"}
+{"chart": "0125", "call": "down", "confidence": 54, "reason": "Downtrend with fresh breakdown below range support, weak bounce", "model": "claude-opus-5-6"}
+{"chart": "0126", "call": "down", "confidence": 52, "reason": "Topping range with lower highs and recent break toward range low", "model": "claude-opus-5-6"}
+{"chart": "0127", "call": "down", "confidence": 53, "reason": "Rejected at upper line, forming lower highs and lower lows", "model": "claude-opus-5-6"}
+{"chart": "0128", "call": "down", "confidence": 52, "reason": "Lower high versus peak, steady selling with weak bounce", "model": "claude-opus-5-6"}
+{"chart": "0129", "call": "down", "confidence": 55, "reason": "Downtrend with weak corrective bounce stalling below broken support", "model": "claude-opus-5-6"}
+{"chart": "0130", "call": "up", "confidence": 51, "reason": "Strong uptrend; pullback approaching prior breakout support above lower line", "model": "claude-opus-5-6"}
+{"chart": "0131", "call": "down", "confidence": 53, "reason": "Strong downtrend; weak rebound with long upper wick rejection", "model": "claude-opus-5-6"}
+{"chart": "0132", "call": "down", "confidence": 52, "reason": "Lower highs and sharp rejection from upper line, though lower wick shows support", "model": "claude-opus-5-6"}
+{"chart": "0133", "call": "down", "confidence": 54, "reason": "Sharp breakdown followed by lower highs in weak consolidation", "model": "claude-opus-5-6"}
+{"chart": "0134", "call": "up", "confidence": 55, "reason": "Uptrend intact with strong recovery after deep pullback", "model": "claude-opus-5-6"}
+{"chart": "0135", "call": "down", "confidence": 53, "reason": "Failed rally, lower highs, momentum pushing toward range lows", "model": "claude-opus-5-6"}
+{"chart": "0136", "call": "down", "confidence": 53, "reason": "Repeated rejection at upper line with strong bearish last candles", "model": "claude-opus-5-6"}
+{"chart": "0137", "call": "up", "confidence": 55, "reason": "Steady uptrend with strong breakout candle to new highs", "model": "claude-opus-5-6"}
+{"chart": "0138", "call": "up", "confidence": 54, "reason": "Strong rally, consolidation, then fresh breakout higher", "model": "claude-opus-5-6"}
+{"chart": "0139", "call": "up", "confidence": 56, "reason": "Tight consolidation near highs after a powerful rally", "model": "claude-opus-5-6"}
+{"chart": "0140", "call": "down", "confidence": 53, "reason": "Sharp selloff from highs with no bounce, weak flat pause", "model": "claude-opus-5-6"}
+{"chart": "0141", "call": "up", "confidence": 56, "reason": "Strong bullish candle continues steady recovery from the spike low", "model": "claude-opus-5-6"}
+{"chart": "0142", "call": "up", "confidence": 54, "reason": "Higher lows since the bottom, price drifting up into the gap", "model": "claude-opus-5-6"}
+{"chart": "0143", "call": "up", "confidence": 56, "reason": "Uptrend intact, tight consolidation just below prior highs", "model": "claude-opus-5-6"}
+{"chart": "0144", "call": "down", "confidence": 51, "reason": "Range with lower highs, recent rejection near the upper area", "model": "claude-opus-5-6"}
+{"chart": "0145", "call": "down", "confidence": 53, "reason": "Lower high and steady selling breaking recent support", "model": "claude-opus-5-6"}
+{"chart": "0146", "call": "up", "confidence": 53, "reason": "Holding gains after sharp rebound, consolidating with higher lows", "model": "claude-opus-5-6"}
+{"chart": "0147", "call": "down", "confidence": 52, "reason": "Long upper wick shows rejection after the breakout", "model": "claude-opus-5-6"}
+{"chart": "0148", "call": "down", "confidence": 53, "reason": "Weak sideways base after sharp breakdown favours continuation", "model": "claude-opus-5-6"}
+{"chart": "0149", "call": "down", "confidence": 54, "reason": "Sharp reversal from new highs with strong selling momentum", "model": "claude-opus-5-6"}
+{"chart": "0150", "call": "up", "confidence": 56, "reason": "Bull flag after strong rally, now breaking upward", "model": "claude-opus-5-6"}
+{"chart": "0151", "call": "up", "confidence": 54, "reason": "Double bottom and strong bounce toward the top of the recent range", "model": "claude-opus-5-6"}
+{"chart": "0152", "call": "down", "confidence": 53, "reason": "Broke below range support with strong bearish momentum candles", "model": "claude-opus-5-6"}
+{"chart": "0153", "call": "down", "confidence": 53, "reason": "Sharp breakdown from the range with only a weak bounce", "model": "claude-opus-5-6"}
+{"chart": "0154", "call": "up", "confidence": 54, "reason": "Uptrend with higher lows; shallow pullback near the highs", "model": "claude-opus-5-6"}
+{"chart": "0155", "call": "up", "confidence": 51, "reason": "Strong rally consolidating near highs, though resistance sits overhead", "model": "claude-opus-5-6"}
+{"chart": "0156", "call": "up", "confidence": 55, "reason": "Repeated lows held; higher closes and tight consolidation after the bounce", "model": "claude-opus-5-6"}
+{"chart": "0157", "call": "down", "confidence": 53, "reason": "Steep decline to new lows, with only weak rebounds", "model": "claude-opus-5-6"}
+{"chart": "0158", "call": "up", "confidence": 52, "reason": "Long lower wick suggests selling exhaustion after an extended drop", "model": "claude-opus-5-6"}
+{"chart": "0159", "call": "down", "confidence": 53, "reason": "Lower highs overall; latest spike was quickly rejected", "model": "claude-opus-5-6"}
+{"chart": "0160", "call": "up", "confidence": 56, "reason": "Recovery trend resuming after pullback held support with lower wicks", "model": "claude-opus-5-6"}
+{"chart": "0161", "call": "up", "confidence": 53, "reason": "Strong breakout above range, holding gains in tight consolidation near highs", "model": "claude-opus-5-6"}
+{"chart": "0162", "call": "down", "confidence": 54, "reason": "Sharp breakdown to new lows; only a weak bounce so far", "model": "claude-opus-5-6"}
+{"chart": "0163", "call": "down", "confidence": 53, "reason": "Steady selling from double top, closing at the low with momentum", "model": "claude-opus-5-6"}
+{"chart": "0164", "call": "up", "confidence": 53, "reason": "Strong uptrend consolidating near highs with higher lows", "model": "claude-opus-5-6"}
+{"chart": "0165", "call": "up", "confidence": 54, "reason": "Double bottom held, rebounding with higher closes", "model": "claude-opus-5-6"}
+{"chart": "0166", "call": "down", "confidence": 54, "reason": "Persistent lower highs, weak consolidation near range lows", "model": "claude-opus-5-6"}
+{"chart": "0167", "call": "down", "confidence": 53, "reason": "Lower high then sharp selloff; bounces rejected with upper wicks", "model": "claude-opus-5-6"}
+{"chart": "0168", "call": "down", "confidence": 54, "reason": "Downtrend with fresh lows after failed consolidation; modest bounce", "model": "claude-opus-5-6"}
+{"chart": "0169", "call": "up", "confidence": 56, "reason": "Steady recovery with higher lows, little resistance inside prior drop zone", "model": "claude-opus-5-6"}
+{"chart": "0170", "call": "up", "confidence": 56, "reason": "Strong uptrend breaking out of consolidation to new highs", "model": "claude-opus-5-6"}
+{"chart": "0171", "call": "down", "confidence": 54, "reason": "Lower highs after double top, closing at range support with bearish momentum", "model": "claude-opus-5-6"}
+{"chart": "0172", "call": "up", "confidence": 54, "reason": "Steady higher lows recovering from the dip toward upper range", "model": "claude-opus-5-6"}
+{"chart": "0173", "call": "down", "confidence": 52, "reason": "Sharp breakdown from double top; bounce only partial so far", "model": "claude-opus-5-6"}
+{"chart": "0174", "call": "down", "confidence": 55, "reason": "Downtrend with weak consolidation beneath broken support", "model": "claude-opus-5-6"}
+{"chart": "0175", "call": "down", "confidence": 52, "reason": "Persistent lower highs and lows, though support is slowing the decline", "model": "claude-opus-5-6"}
+{"chart": "0176", "call": "up", "confidence": 53, "reason": "Strong uptrend with higher lows, despite rejection wick at the high", "model": "claude-opus-5-6"}
+{"chart": "0177", "call": "up", "confidence": 56, "reason": "Bullish consolidation near highs after strong breakout and pullback", "model": "claude-opus-5-6"}
+{"chart": "0178", "call": "down", "confidence": 53, "reason": "Lower highs since the spike and fading short-term momentum", "model": "claude-opus-5-6"}
+{"chart": "0179", "call": "up", "confidence": 53, "reason": "Selloff stalling near earlier base support, with a small bounce", "model": "claude-opus-5-6"}
+{"chart": "0180", "call": "up", "confidence": 52, "reason": "Range holding higher lows, with repeated tests of the upper line", "model": "claude-opus-5-6"}
+{"chart": "0181", "call": "up", "confidence": 55, "reason": "Strong impulsive reversal from range lows breaks the recent downtrend", "model": "claude-opus-5-6"}
+{"chart": "0182", "call": "up", "confidence": 54, "reason": "Higher low and steady recovery with dips being bought", "model": "claude-opus-5-6"}
+{"chart": "0183", "call": "up", "confidence": 51, "reason": "Bounce from higher low, but recent selloff keeps it balanced", "model": "claude-opus-5-6"}
+{"chart": "0184", "call": "up", "confidence": 53, "reason": "Uptrend consolidating above breakout level with support holding", "model": "claude-opus-5-6"}
+{"chart": "0185", "call": "down", "confidence": 56, "reason": "Weak rebound after crash rolled over into lower highs", "model": "claude-opus-5-6"}
+{"chart": "0186", "call": "up", "confidence": 54, "reason": "Sharp V-shaped recovery holding near highs with higher lows", "model": "claude-opus-5-6"}
+{"chart": "0187", "call": "up", "confidence": 53, "reason": "Uptrend intact, pullback forming a base and turning higher", "model": "claude-opus-5-6"}
+{"chart": "0188", "call": "up", "confidence": 53, "reason": "Uptrend with support defended twice and tight consolidation near highs", "model": "claude-opus-5-6"}
+{"chart": "0189", "call": "down", "confidence": 55, "reason": "Accelerating selloff with lower highs and broken support", "model": "claude-opus-5-6"}
+{"chart": "0190", "call": "down", "confidence": 54, "reason": "Dominant downtrend, with weak bounce stalling below former support", "model": "claude-opus-5-6"}
+{"chart": "0191", "call": "up", "confidence": 56, "reason": "Strong uptrend, consolidating near highs with a higher low forming", "model": "claude-opus-5-6"}
+{"chart": "0192", "call": "down", "confidence": 53, "reason": "Lower high and sharp bearish last candle, though support lies below", "model": "claude-opus-5-6"}
+{"chart": "0193", "call": "down", "confidence": 54, "reason": "Series of lower highs; latest spike was rejected", "model": "claude-opus-5-6"}
+{"chart": "0194", "call": "up", "confidence": 52, "reason": "Higher lows since mid-chart, consolidating above support", "model": "claude-opus-5-6"}
+{"chart": "0195", "call": "down", "confidence": 56, "reason": "Strong downtrend, weak bounce after fresh breakdown", "model": "claude-opus-5-6"}
+{"chart": "0196", "call": "up", "confidence": 56, "reason": "Rebound from the low broke above the recent range", "model": "claude-opus-5-6"}
+{"chart": "0197", "call": "down", "confidence": 53, "reason": "Persistent downtrend with lower highs, only a weak bounce", "model": "claude-opus-5-6"}
+{"chart": "0198", "call": "up", "confidence": 54, "reason": "Double bottom base, higher lows, holding gains near range top", "model": "claude-opus-5-6"}
+{"chart": "0199", "call": "up", "confidence": 51, "reason": "Recent higher high and shallow pullback within a broad range", "model": "claude-opus-5-6"}
+{"chart": "0200", "call": "down", "confidence": 55, "reason": "Topped out, lower highs and lows, bounce rejected", "model": "claude-opus-5-6"}
+{"chart": "0201", "call": "up", "confidence": 55, "reason": "V-shaped recovery with higher lows, consolidating after a strong push", "model": "claude-opus-5-6"}
+{"chart": "0202", "call": "down", "confidence": 53, "reason": "Lower high near resistance followed by strong bearish candle", "model": "claude-opus-5-6"}
+{"chart": "0203", "call": "up", "confidence": 52, "reason": "Strong momentum breaking above recent swing highs", "model": "claude-opus-5-6"}
+{"chart": "0204", "call": "down", "confidence": 54, "reason": "Rejected near range top, pulling back within wide range", "model": "claude-opus-5-6"}
+{"chart": "0205", "call": "up", "confidence": 57, "reason": "Steady recovery breaking tight consolidation, room into the prior gap", "model": "claude-opus-5-6"}
+{"chart": "0206", "call": "down", "confidence": 52, "reason": "Broader downtrend, rebound rejected at prior resistance", "model": "claude-opus-5-6"}
+{"chart": "0207", "call": "up", "confidence": 53, "reason": "Rebound from range low with higher low after large rally", "model": "claude-opus-5-6"}
+{"chart": "0208", "call": "down", "confidence": 54, "reason": "Sharp breakdown from topping range with weak bounce", "model": "claude-opus-5-6"}
+{"chart": "0209", "call": "up", "confidence": 53, "reason": "Strong breakout trend with persistent momentum, though extended", "model": "claude-opus-5-6"}
+{"chart": "0210", "call": "up", "confidence": 52, "reason": "Recovering with higher lows after the sharp gap down", "model": "claude-opus-5-6"}
+{"chart": "0211", "call": "down", "confidence": 52, "reason": "Lower highs after spike; rejection wick on the last candle", "model": "claude-opus-5-6"}
+{"chart": "0212", "call": "down", "confidence": 54, "reason": "Persistent downtrend with strong breakdown candle to new lows", "model": "claude-opus-5-6"}
+{"chart": "0213", "call": "up", "confidence": 52, "reason": "Uptrend intact; pullback stabilising above prior support", "model": "claude-opus-5-6"}
+{"chart": "0214", "call": "down", "confidence": 52, "reason": "Topping pattern and sharp drop; retest of breakout zone likely", "model": "claude-opus-5-6"}
+{"chart": "0215", "call": "up", "confidence": 52, "reason": "Strong impulse off the lows suggests reversal despite the pullback", "model": "claude-opus-5-6"}
+{"chart": "0216", "call": "down", "confidence": 52, "reason": "Rejection wick at high; pullback toward broken resistance underway", "model": "claude-opus-5-6"}
+{"chart": "0217", "call": "up", "confidence": 55, "reason": "Higher lows, impulse up, then tight consolidation holding gains", "model": "claude-opus-5-6"}
+{"chart": "0218", "call": "up", "confidence": 53, "reason": "Rising lows since crash, pressing against resistance", "model": "claude-opus-5-6"}
+{"chart": "0219", "call": "up", "confidence": 52, "reason": "Base at lows followed by strong bounce with momentum", "model": "claude-opus-5-6"}
+{"chart": "0220", "call": "up", "confidence": 51, "reason": "Selling exhausted; small base and higher closes after steep decline", "model": "claude-opus-5-6"}
+{"chart": "0221", "call": "up", "confidence": 52, "reason": "Long lower wick rejection near prior low hints at a double bottom", "model": "claude-opus-5-6"}
+{"chart": "0222", "call": "up", "confidence": 53, "reason": "Basing after crash, long lower wick rejection and strong last candle", "model": "claude-opus-5-6"}
+{"chart": "0223", "call": "up", "confidence": 54, "reason": "Steady recovery with higher lows, consolidating just below resistance", "model": "claude-opus-5-6"}
+{"chart": "0224", "call": "up", "confidence": 52, "reason": "Base after selloff with higher lows, pressing range top", "model": "claude-opus-5-6"}
+{"chart": "0225", "call": "down", "confidence": 54, "reason": "Persistent downtrend with lower highs and fresh breakdown", "model": "claude-opus-5-6"}
+{"chart": "0226", "call": "up", "confidence": 52, "reason": "Strong rally followed by shallow pullback, momentum still upward", "model": "claude-opus-5-6"}
+{"chart": "0227", "call": "up", "confidence": 51, "reason": "Uptrend intact with higher highs, though the latest pullback is sharp", "model": "claude-opus-5-6"}
+{"chart": "0228", "call": "up", "confidence": 55, "reason": "Strong impulse off double bottom, holding gains in tight consolidation", "model": "claude-opus-5-6"}
+{"chart": "0229", "call": "up", "confidence": 53, "reason": "Broader uptrend, pullback bottomed and is turning higher", "model": "claude-opus-5-6"}
+{"chart": "0230", "call": "up", "confidence": 51, "reason": "Strong recovery from lows, modest pullback beneath resistance", "model": "claude-opus-5-6"}
+{"chart": "0231", "call": "up", "confidence": 55, "reason": "Strong uptrend consolidating at highs; long lower wick shows dip buying", "model": "claude-opus-5-6"}
+{"chart": "0232", "call": "down", "confidence": 54, "reason": "Sharp breakdown from lower high with strong bearish momentum, though support lies nearby", "model": "claude-opus-5-6"}
+{"chart": "0233", "call": "up", "confidence": 56, "reason": "Strong impulsive breakout above the whole range, closing near highs", "model": "claude-opus-5-6"}
+{"chart": "0234", "call": "down", "confidence": 53, "reason": "Lower highs and renewed selling toward range lows within broader downtrend", "model": "claude-opus-5-6"}
+{"chart": "0235", "call": "up", "confidence": 54, "reason": "Recovery uptrend holding, tight consolidation after pullback with higher lows", "model": "claude-opus-5-6"}
+{"chart": "0236", "call": "up", "confidence": 56, "reason": "Uptrend with higher lows, closing at highs after sharp dip was bought", "model": "claude-opus-5-6"}
+{"chart": "0237", "call": "up", "confidence": 56, "reason": "Steady higher highs, with little resistance until the prior breakdown zone", "model": "claude-opus-5-6"}
+{"chart": "0238", "call": "down", "confidence": 55, "reason": "Lower highs and fresh breakdown with momentum toward prior swing low", "model": "claude-opus-5-6"}
+{"chart": "0239", "call": "up", "confidence": 55, "reason": "Breakout above multi-day range, holding gains near highs", "model": "claude-opus-5-6"}
+{"chart": "0240", "call": "down", "confidence": 51, "reason": "Volatile rebound rejected after steep selloff from highs; direction nearly balanced", "model": "claude-opus-5-6"}
+{"chart": "0241", "call": "down", "confidence": 53, "reason": "Strong downtrend, weak rebound stalling with upper wick rejections", "model": "claude-opus-5-6"}
+{"chart": "0242", "call": "up", "confidence": 52, "reason": "Repeated support holds near lows; base forming after long decline", "model": "claude-opus-5-6"}
+{"chart": "0243", "call": "down", "confidence": 54, "reason": "Lower highs within topping range, drifting toward support", "model": "claude-opus-5-6"}
+{"chart": "0244", "call": "up", "confidence": 53, "reason": "Uptrend intact, recovering after sharp wick rejection of lows", "model": "claude-opus-5-6"}
+{"chart": "0245", "call": "down", "confidence": 52, "reason": "Lower highs after topping, momentum fading near range support", "model": "claude-opus-5-6"}
+{"chart": "0246", "call": "down", "confidence": 55, "reason": "Strong bearish candle continues steady decline from spike high", "model": "claude-opus-5-6"}
+{"chart": "0247", "call": "up", "confidence": 53, "reason": "Strong breakout above recent range highs with momentum", "model": "claude-opus-5-6"}
+{"chart": "0248", "call": "down", "confidence": 54, "reason": "Persistent downtrend with fresh lows and only a small bounce", "model": "claude-opus-5-6"}
+{"chart": "0249", "call": "down", "confidence": 56, "reason": "Downtrend, rejected repeatedly at upper line, turning lower", "model": "claude-opus-5-6"}
+{"chart": "0250", "call": "up", "confidence": 53, "reason": "Range support held repeatedly; bullish last candle suggests rebound", "model": "claude-opus-5-6"}
+{"chart": "0251", "call": "down", "confidence": 53, "reason": "Persistent lower highs and lower lows; sellers rejected the latest bounce", "model": "claude-opus-5-6"}
+{"chart": "0252", "call": "up", "confidence": 53, "reason": "Recovery from low holding with higher low above support", "model": "claude-opus-5-6"}
+{"chart": "0253", "call": "up", "confidence": 54, "reason": "Uptrend from low intact; sharp dip was bought with long wicks", "model": "claude-opus-5-6"}
+{"chart": "0254", "call": "down", "confidence": 54, "reason": "Strong downtrend, weak bounce rejected below resistance", "model": "claude-opus-5-6"}
+{"chart": "0255", "call": "down", "confidence": 53, "reason": "Range breakdown with strong bearish momentum and failed bounce", "model": "claude-opus-5-6"}
+{"chart": "0256", "call": "down", "confidence": 56, "reason": "Steady downtrend, long upper wick rejection near lows", "model": "claude-opus-5-6"}
+{"chart": "0257", "call": "down", "confidence": 51, "reason": "Sharp drop from lower high, only a weak bounce so far", "model": "claude-opus-5-6"}
+{"chart": "0258", "call": "up", "confidence": 56, "reason": "Clean steady uptrend consolidating at highs", "model": "claude-opus-5-6"}
+{"chart": "0259", "call": "up", "confidence": 53, "reason": "Long lower wick rejection followed by steady higher closes", "model": "claude-opus-5-6"}
+{"chart": "0260", "call": "up", "confidence": 55, "reason": "Uptrend, sharp dip fully recovered, consolidating near highs", "model": "claude-opus-5-6"}
+{"chart": "0261", "call": "up", "confidence": 51, "reason": "Bounce from repeated support, though the broader pattern still shows lower highs", "model": "claude-opus-5-6"}
+{"chart": "0262", "call": "up", "confidence": 54, "reason": "Strong reversal off lows, higher low and renewed momentum toward recent high", "model": "claude-opus-5-6"}
+{"chart": "0263", "call": "up", "confidence": 52, "reason": "Strong V-shaped recovery, but upper wick shows resistance at prior high", "model": "claude-opus-5-6"}
+{"chart": "0264", "call": "up", "confidence": 52, "reason": "Higher lows after the sell-off, support held, recovering toward the range", "model": "claude-opus-5-6"}
+{"chart": "0265", "call": "up", "confidence": 51, "reason": "Basing after crash with slightly higher recent lows inside the range", "model": "claude-opus-5-6"}
+{"chart": "0266", "call": "down", "confidence": 55, "reason": "Persistent downtrend with lower highs and fresh lows at the close", "model": "claude-opus-5-6"}
+{"chart": "0267", "call": "down", "confidence": 51, "reason": "Lower highs after the peak; bounce is weak beneath broken support", "model": "claude-opus-5-6"}
+{"chart": "0268", "call": "up", "confidence": 51, "reason": "Recovery structure intact, though sharp rejection near upper line weakens it", "model": "claude-opus-5-6"}
+{"chart": "0269", "call": "up", "confidence": 53, "reason": "Double bottom near prior low with higher lows and a strong last candle", "model": "claude-opus-5-6"}
+{"chart": "0270", "call": "down", "confidence": 55, "reason": "Bear flag broke down with strong selling candle to new swing low", "model": "claude-opus-5-6"}
+{"chart": "0271", "call": "up", "confidence": 52, "reason": "Long lower wick rejection and strong bounce after capitulation suggest base forming", "model": "claude-opus-5-6"}
+{"chart": "0272", "call": "down", "confidence": 52, "reason": "Lower high after peak, with a strong bearish last candle", "model": "claude-opus-5-6"}
+{"chart": "0273", "call": "up", "confidence": 52, "reason": "Sharp V-shaped recovery from support within a broader uptrend", "model": "claude-opus-5-6"}
+{"chart": "0274", "call": "up", "confidence": 55, "reason": "Steady recovery consolidating near highs, gap area above attracts price", "model": "claude-opus-5-6"}
+{"chart": "0275", "call": "down", "confidence": 55, "reason": "Lower highs and lows, with spike up firmly rejected", "model": "claude-opus-5-6"}
+{"chart": "0276", "call": "up", "confidence": 51, "reason": "Sideways range with slightly rising lows after base", "model": "claude-opus-5-6"}
+{"chart": "0277", "call": "down", "confidence": 53, "reason": "Lower highs after double top, pressing on range support", "model": "claude-opus-5-6"}
+{"chart": "0278", "call": "up", "confidence": 54, "reason": "Strong breakout momentum closing near the highs", "model": "claude-opus-5-6"}
+{"chart": "0279", "call": "up", "confidence": 53, "reason": "Uptrend consolidating near highs with higher lows", "model": "claude-opus-5-6"}
+{"chart": "0280", "call": "up", "confidence": 54, "reason": "Impulsive rally from base, holding gains with higher closes", "model": "claude-opus-5-6"}
+{"chart": "0281", "call": "down", "confidence": 54, "reason": "Sharp breakdown, lower highs, weak bounces; bearish momentum persists", "model": "claude-opus-5-6"}
+{"chart": "0282", "call": "down", "confidence": 52, "reason": "Rejection wicks below resistance after rally, two strong red candles", "model": "claude-opus-5-6"}
+{"chart": "0283", "call": "up", "confidence": 54, "reason": "Uptrend with breakout above prior high, higher lows intact", "model": "claude-opus-5-6"}
+{"chart": "0284", "call": "up", "confidence": 54, "reason": "Uptrend consolidating above breakout zone, small higher closes", "model": "claude-opus-5-6"}
+{"chart": "0285", "call": "up", "confidence": 55, "reason": "Strong breakout momentum, holding near highs without rejection", "model": "claude-opus-5-6"}
+{"chart": "0286", "call": "down", "confidence": 53, "reason": "Near range resistance with repeated upper wick rejections", "model": "claude-opus-5-6"}
+{"chart": "0287", "call": "down", "confidence": 52, "reason": "Persistent decline with lower highs, though support is near", "model": "claude-opus-5-6"}
+{"chart": "0288", "call": "up", "confidence": 54, "reason": "Repeated long lower wicks show buying at range support", "model": "claude-opus-5-6"}
+{"chart": "0289", "call": "down", "confidence": 54, "reason": "Lower highs, weak consolidation near lows after selloff", "model": "claude-opus-5-6"}
+{"chart": "0290", "call": "up", "confidence": 56, "reason": "Steady higher lows from double bottom, breaking recent range high", "model": "claude-opus-5-6"}
+{"chart": "0291", "call": "down", "confidence": 54, "reason": "Vertical spike rejected at the highs, three red candles retracing the move", "model": "claude-opus-5-6"}
+{"chart": "0292", "call": "up", "confidence": 53, "reason": "Breakout above long consolidation, shallow pullback holding above prior range", "model": "claude-opus-5-6"}
+{"chart": "0293", "call": "up", "confidence": 53, "reason": "Strong recovery from the selloff low back into the prior range", "model": "claude-opus-5-6"}
+{"chart": "0294", "call": "down", "confidence": 55, "reason": "Large bearish candle after rejection near range highs", "model": "claude-opus-5-6"}
+{"chart": "0295", "call": "up", "confidence": 54, "reason": "Uptrend intact, pullback held above earlier resistance and stabilised", "model": "claude-opus-5-6"}
+{"chart": "0296", "call": "down", "confidence": 55, "reason": "Persistent downtrend with lower highs and fresh lows despite last bounce", "model": "claude-opus-5-6"}
+{"chart": "0297", "call": "down", "confidence": 52, "reason": "Dominant downtrend, small bounce from lows still under resistance", "model": "claude-opus-5-6"}
+{"chart": "0298", "call": "down", "confidence": 55, "reason": "Lower highs, rejection at upper line and fading momentum", "model": "claude-opus-5-6"}
+{"chart": "0299", "call": "up", "confidence": 51, "reason": "Choppy range with slightly higher lows recently, little directional edge", "model": "claude-opus-5-6"}
+{"chart": "0300", "call": "up", "confidence": 54, "reason": "Double bottom rebound with steady higher highs and higher lows", "model": "claude-opus-5-6"}
+{"chart": "0301", "call": "down", "confidence": 55, "reason": "Large bearish candle rejects the range top within a broader downtrend", "model": "claude-opus-5-6"}
+{"chart": "0302", "call": "up", "confidence": 54, "reason": "Higher lows after bottoming, followed by a strong bullish breakout candle", "model": "claude-opus-5-6"}
+{"chart": "0303", "call": "up", "confidence": 54, "reason": "Strong uptrend with only a shallow pullback from the highs", "model": "claude-opus-5-6"}
+{"chart": "0304", "call": "up", "confidence": 55, "reason": "Sharp recovery from the low, with buyers quickly absorbing the pullback", "model": "claude-opus-5-6"}
+{"chart": "0305", "call": "up", "confidence": 53, "reason": "Higher lows and steady climb, consolidating near recent highs", "model": "claude-opus-5-6"}
+{"chart": "0306", "call": "down", "confidence": 56, "reason": "Persistent downtrend; bounce failed at resistance and is rolling over", "model": "claude-opus-5-6"}
+{"chart": "0307", "call": "down", "confidence": 52, "reason": "Upper wick rejection and two bearish candles after the rally", "model": "claude-opus-5-6"}
+{"chart": "0308", "call": "down", "confidence": 52, "reason": "Dominant downtrend, with the rebound stalling near range resistance", "model": "claude-opus-5-6"}
+{"chart": "0309", "call": "down", "confidence": 54, "reason": "Lower high followed by strong bearish candles and weak bounces", "model": "claude-opus-5-6"}
+{"chart": "0310", "call": "up", "confidence": 56, "reason": "Strong uptrend with fresh breakout and closes near the highs", "model": "claude-opus-5-6"}
+{"chart": "0311", "call": "up", "confidence": 55, "reason": "Strong recovery, consolidating near highs with higher low", "model": "claude-opus-5-6"}
+{"chart": "0312", "call": "up", "confidence": 51, "reason": "Support held repeatedly above lower line; recent bounce, though upper wick rejection", "model": "claude-opus-5-6"}
+{"chart": "0313", "call": "up", "confidence": 56, "reason": "Tight bullish consolidation after strong breakout", "model": "claude-opus-5-6"}
+{"chart": "0314", "call": "down", "confidence": 51, "reason": "Rolling over below former support turned resistance", "model": "claude-opus-5-6"}
+{"chart": "0315", "call": "up", "confidence": 54, "reason": "Uptrend intact with strong rebound from higher support", "model": "claude-opus-5-6"}
+{"chart": "0316", "call": "down", "confidence": 54, "reason": "Lower highs and weak bounce after sharp selloff", "model": "claude-opus-5-6"}
+{"chart": "0317", "call": "down", "confidence": 52, "reason": "Fading steadily after failed push above the upper line", "model": "claude-opus-5-6"}
+{"chart": "0318", "call": "up", "confidence": 52, "reason": "Higher lows and rising closes after the downtrend's bottom", "model": "claude-opus-5-6"}
+{"chart": "0319", "call": "down", "confidence": 54, "reason": "Lower highs from range top, momentum turning down", "model": "claude-opus-5-6"}
+{"chart": "0320", "call": "up", "confidence": 53, "reason": "Strong impulse up, shallow pullback above prior resistance", "model": "claude-opus-5-6"}
+{"chart": "0321", "call": "down", "confidence": 53, "reason": "Rejected at new high with strong bearish candle; pullback toward breakout support likely", "model": "claude-opus-5-6"}
+{"chart": "0322", "call": "down", "confidence": 53, "reason": "Strong downtrend with fresh breakdown, only a tiny bounce so far", "model": "claude-opus-5-6"}
+{"chart": "0323", "call": "up", "confidence": 55, "reason": "Higher highs and higher lows since the capitulation wick, fresh breakout candle", "model": "claude-opus-5-6"}
+{"chart": "0324", "call": "down", "confidence": 53, "reason": "Lower highs and weak bounce; sellers pressing toward recent spike low", "model": "claude-opus-5-6"}
+{"chart": "0325", "call": "up", "confidence": 54, "reason": "Double bottom rebound, holding gains in tight consolidation", "model": "claude-opus-5-6"}
+{"chart": "0326", "call": "up", "confidence": 54, "reason": "Uptrend pullback held above support and is turning higher", "model": "claude-opus-5-6"}
+{"chart": "0327", "call": "up", "confidence": 54, "reason": "Base with rising lows, pressing against range resistance", "model": "claude-opus-5-6"}
+{"chart": "0328", "call": "down", "confidence": 52, "reason": "Lower high near resistance followed by sharp drop and weak bounce", "model": "claude-opus-5-6"}
+{"chart": "0329", "call": "up", "confidence": 52, "reason": "Sharp reversal from base with strong momentum candles", "model": "claude-opus-5-6"}
+{"chart": "0330", "call": "down", "confidence": 53, "reason": "Long upper wick rejection at resistance after an overextended rally", "model": "claude-opus-5-6"}
+{"chart": "0331", "call": "down", "confidence": 54, "reason": "Persistent lower highs and strong selling, though short-term oversold near prior support", "model": "claude-opus-5-6"}
+{"chart": "0332", "call": "down", "confidence": 53, "reason": "Lower highs after rally top; pullback momentum continues", "model": "claude-opus-5-6"}
+{"chart": "0333", "call": "up", "confidence": 51, "reason": "Wide range, price mid-range, higher lows since start", "model": "claude-opus-5-6"}
+{"chart": "0334", "call": "down", "confidence": 54, "reason": "Large bearish candle erased the breakout, momentum down", "model": "claude-opus-5-6"}
+{"chart": "0335", "call": "up", "confidence": 55, "reason": "Steady recovery with higher lows after sharp selloff", "model": "claude-opus-5-6"}
+{"chart": "0336", "call": "up", "confidence": 51, "reason": "Range support held repeatedly, recent rebound from lows", "model": "claude-opus-5-6"}
+{"chart": "0337", "call": "up", "confidence": 52, "reason": "Basing after selloff, bounce holding above recent low", "model": "claude-opus-5-6"}
+{"chart": "0338", "call": "down", "confidence": 55, "reason": "Sharp rejection at resistance, breaking recent range lows", "model": "claude-opus-5-6"}
+{"chart": "0339", "call": "down", "confidence": 54, "reason": "Clear downtrend with weak consolidation near lows", "model": "claude-opus-5-6"}
+{"chart": "0340", "call": "up", "confidence": 51, "reason": "Higher lows since bottom, pullback holding near recent support", "model": "claude-opus-5-6"}
+{"chart": "0341", "call": "up", "confidence": 55, "reason": "Double bottom with gap up after extended selloff suggests a relief bounce", "model": "claude-opus-5-6"}
+{"chart": "0342", "call": "down", "confidence": 56, "reason": "Lower highs and fresh breakdown below recent support", "model": "claude-opus-5-6"}
+{"chart": "0343", "call": "up", "confidence": 53, "reason": "Breakout above range with higher highs, mild pullback", "model": "claude-opus-5-6"}
+{"chart": "0344", "call": "down", "confidence": 55, "reason": "Topping structure, sharp drop, weak bounces with lower highs", "model": "claude-opus-5-6"}
+{"chart": "0345", "call": "down", "confidence": 51, "reason": "Lower highs and sharp drop, though range support is near", "model": "claude-opus-5-6"}
+{"chart": "0346", "call": "up", "confidence": 52, "reason": "Steady recovery from capitulation low, though the larger trend is down", "model": "claude-opus-5-6"}
+{"chart": "0347", "call": "down", "confidence": 55, "reason": "Strong downtrend making new lows after a weak consolidation", "model": "claude-opus-5-6"}
+{"chart": "0348", "call": "up", "confidence": 55, "reason": "Strong breakout above range highs with momentum", "model": "claude-opus-5-6"}
+{"chart": "0349", "call": "up", "confidence": 53, "reason": "Uptrend intact, pullback stabilising above prior resistance", "model": "claude-opus-5-6"}
+{"chart": "0350", "call": "down", "confidence": 53, "reason": "Spike rejected, steady selling retracing toward breakout level", "model": "claude-opus-5-6"}
+{"chart": "0361", "call": "up", "confidence": 52, "reason": "Strong bounce candle from support within a broader uptrend", "model": "claude-opus-5-6"}
+{"chart": "0362", "call": "up", "confidence": 54, "reason": "Higher lows after repeated rejection of the lower area", "model": "claude-opus-5-6"}
+{"chart": "0363", "call": "down", "confidence": 55, "reason": "Steep downtrend with weak consolidation near the lows", "model": "claude-opus-5-6"}
+{"chart": "0364", "call": "up", "confidence": 55, "reason": "Persistent uptrend, consolidating near highs with dips bought", "model": "claude-opus-5-6"}
+{"chart": "0365", "call": "down", "confidence": 53, "reason": "Downtrend with lower highs and a weak bounce", "model": "claude-opus-5-6"}
+{"chart": "0366", "call": "up", "confidence": 51, "reason": "Recovery trend with higher lows, though resistance is near", "model": "claude-opus-5-6"}
+{"chart": "0367", "call": "down", "confidence": 54, "reason": "Sharp breakdown followed by a feeble bounce that is rolling over", "model": "claude-opus-5-6"}
+{"chart": "0368", "call": "up", "confidence": 52, "reason": "Strong uptrend intact, sharp pullback was bought", "model": "claude-opus-5-6"}
+{"chart": "0369", "call": "up", "confidence": 51, "reason": "Steady recovery from the low with higher lows", "model": "claude-opus-5-6"}
+{"chart": "0370", "call": "down", "confidence": 55, "reason": "Lower highs and lower lows, failed retest of broken support", "model": "claude-opus-5-6"}
+{"chart": "0351", "call": "down", "confidence": 55, "reason": "Downtrend persists; failed bounce and fresh low at the last candle", "model": "claude-opus-5-6"}
+{"chart": "0352", "call": "up", "confidence": 54, "reason": "Strong breakout above range, holding gains in tight consolidation", "model": "claude-opus-5-6"}
+{"chart": "0353", "call": "up", "confidence": 52, "reason": "Higher lows since bottom, though resistance overhead is repeatedly rejecting", "model": "claude-opus-5-6"}
+{"chart": "0354", "call": "down", "confidence": 55, "reason": "Lower highs after peak; weak bounce rejected at upper line", "model": "claude-opus-5-6"}
+{"chart": "0355", "call": "down", "confidence": 51, "reason": "Choppy range with slightly lower highs; little directional edge", "model": "claude-opus-5-6"}
+{"chart": "0356", "call": "down", "confidence": 54, "reason": "Dominant downtrend, lower highs, price pressing toward base support", "model": "claude-opus-5-6"}
+{"chart": "0357", "call": "up", "confidence": 56, "reason": "Powerful breakout with continued higher closes and shallow pullbacks", "model": "claude-opus-5-6"}
+{"chart": "0358", "call": "up", "confidence": 54, "reason": "Rising steps of higher lows, strong closing candle at highs", "model": "claude-opus-5-6"}
+{"chart": "0359", "call": "up", "confidence": 51, "reason": "Rebound from support holds, but lower high makes edge slim", "model": "claude-opus-5-6"}
+{"chart": "0360", "call": "down", "confidence": 51, "reason": "Sharp rally stalled near resistance with long upper wick rejection", "model": "claude-opus-5-6"}
+{"chart": "0371", "call": "up", "confidence": 53, "reason": "Recovery from lows, higher low held, and price is bouncing again", "model": "claude-opus-5-6"}
+{"chart": "0372", "call": "up", "confidence": 53, "reason": "Sharp rejection of new low suggests double bottom, though downtrend persists", "model": "claude-opus-5-6"}
+{"chart": "0373", "call": "down", "confidence": 55, "reason": "Fresh breakdown to new lows with strong bearish momentum", "model": "claude-opus-5-6"}
+{"chart": "0374", "call": "down", "confidence": 54, "reason": "Lower highs, failed bounce, and price retesting support", "model": "claude-opus-5-6"}
+{"chart": "0375", "call": "up", "confidence": 53, "reason": "Strong rebound from lows, consolidating near recent highs", "model": "claude-opus-5-6"}
+{"chart": "0376", "call": "down", "confidence": 54, "reason": "Range broke lower, with weak bounces and drifting lower highs", "model": "claude-opus-5-6"}
+{"chart": "0377", "call": "up", "confidence": 52, "reason": "Higher lows after support test, but long upper wick shows selling", "model": "claude-opus-5-6"}
+{"chart": "0378", "call": "up", "confidence": 55, "reason": "Repeated support held and strong bullish candles are breaking the base", "model": "claude-opus-5-6"}
+{"chart": "0379", "call": "up", "confidence": 54, "reason": "Powerful breakout candle from base reaching recent swing highs", "model": "claude-opus-5-6"}
+{"chart": "0380", "call": "up", "confidence": 55, "reason": "Steady uptrend with breakout above prior highs holding", "model": "claude-opus-5-6"}
+{"chart": "0381", "call": "up", "confidence": 53, "reason": "Long lower wick rejects a new low near prior support", "model": "claude-opus-5-6"}
+{"chart": "0382", "call": "down", "confidence": 52, "reason": "Persistent decline with lower highs, only weak stabilisation so far", "model": "claude-opus-5-6"}
+{"chart": "0383", "call": "up", "confidence": 53, "reason": "Higher lows building inside the range, pressing toward upper boundary", "model": "claude-opus-5-6"}
+{"chart": "0384", "call": "down", "confidence": 54, "reason": "Lower highs after topping, repeated rejection near the upper line", "model": "claude-opus-5-6"}
+{"chart": "0385", "call": "up", "confidence": 54, "reason": "Recovery uptrend consolidating above support after a pullback", "model": "claude-opus-5-6"}
+{"chart": "0386", "call": "up", "confidence": 55, "reason": "Higher lows and strong bounce resume the recovery trend", "model": "claude-opus-5-6"}
+{"chart": "0387", "call": "up", "confidence": 56, "reason": "Breakout above recent swing high from a basing pattern", "model": "claude-opus-5-6"}
+{"chart": "0388", "call": "down", "confidence": 53, "reason": "Strong downtrend, with only a small bounce so far", "model": "claude-opus-5-6"}
+{"chart": "0389", "call": "down", "confidence": 53, "reason": "Range breakdown with lower highs, though last candle rebounded sharply", "model": "claude-opus-5-6"}
+{"chart": "0390", "call": "up", "confidence": 52, "reason": "Buying after an exhaustion gap down, partial gap fill possible", "model": "claude-opus-5-6"}
+{"chart": "0401", "call": "up", "confidence": 51, "reason": "Pullback stabilised in tight consolidation above higher lows", "model": "claude-opus-5-6"}
+{"chart": "0402", "call": "up", "confidence": 53, "reason": "Rising trend of higher lows; bounce after spike reversal", "model": "claude-opus-5-6"}
+{"chart": "0403", "call": "down", "confidence": 54, "reason": "Lower highs after peak, fresh breakdown with momentum", "model": "claude-opus-5-6"}
+{"chart": "0404", "call": "up", "confidence": 53, "reason": "Strong recovery holding near range highs with support below", "model": "claude-opus-5-6"}
+{"chart": "0405", "call": "down", "confidence": 52, "reason": "Lower highs and lower lows since the peak", "model": "claude-opus-5-6"}
+{"chart": "0406", "call": "down", "confidence": 54, "reason": "Decisive break below long-standing support with strong momentum", "model": "claude-opus-5-6"}
+{"chart": "0407", "call": "down", "confidence": 54, "reason": "Decisive break below long-standing support with strong momentum", "model": "claude-opus-5-6"}
+{"chart": "0408", "call": "down", "confidence": 51, "reason": "Sharp rejection from highs after extended rally", "model": "claude-opus-5-6"}
+{"chart": "0409", "call": "up", "confidence": 55, "reason": "Steady uptrend with higher lows and quick dip recovery", "model": "claude-opus-5-6"}
+{"chart": "0410", "call": "up", "confidence": 53, "reason": "Persistent uptrend; shallow pullback near highs", "model": "claude-opus-5-6"}
+{"chart": "0391", "call": "up", "confidence": 53, "reason": "Strong rebound from range lows with consecutive green candles, though resistance sits overhead", "model": "claude-opus-5-6"}
+{"chart": "0392", "call": "up", "confidence": 53, "reason": "Bullish structure holds above breakout; strong recovery candle despite the current pullback", "model": "claude-opus-5-6"}
+{"chart": "0393", "call": "down", "confidence": 53, "reason": "Repeated rejection at the highs with lower highs forming after extended rally", "model": "claude-opus-5-6"}
+{"chart": "0394", "call": "up", "confidence": 54, "reason": "Uptrend intact, support wick rejected and strong green bounce", "model": "claude-opus-5-6"}
+{"chart": "0395", "call": "down", "confidence": 55, "reason": "Failed breakout with large bearish candle in a range-bound, mean-reverting market", "model": "claude-opus-5-6"}
+{"chart": "0396", "call": "up", "confidence": 54, "reason": "Strong uptrend with only a shallow pullback from highs", "model": "claude-opus-5-6"}
+{"chart": "0397", "call": "up", "confidence": 55, "reason": "Fresh breakout from long consolidation within an established uptrend", "model": "claude-opus-5-6"}
+{"chart": "0398", "call": "up", "confidence": 55, "reason": "Higher lows and a close above recent swing highs suggest continued recovery", "model": "claude-opus-5-6"}
+{"chart": "0399", "call": "down", "confidence": 53, "reason": "Persistent downtrend with new lows, though last candle shows lower-wick rejection", "model": "claude-opus-5-6"}
+{"chart": "0400", "call": "down", "confidence": 54, "reason": "Strong downtrend, consolidation broke lower and the bounce remains weak", "model": "claude-opus-5-6"}
+{"chart": "0411", "call": "up", "confidence": 53, "reason": "Uptrend intact, higher lows inside consolidation near the highs", "model": "claude-opus-5-6"}
+{"chart": "0412", "call": "up", "confidence": 52, "reason": "Higher lows and fresh push toward range top, though resistance is near", "model": "claude-opus-5-6"}
+{"chart": "0413", "call": "down", "confidence": 53, "reason": "Lower highs since the spike, weak bounces", "model": "claude-opus-5-6"}
+{"chart": "0414", "call": "down", "confidence": 53, "reason": "Range breakdown with weak, sold rebounds", "model": "claude-opus-5-6"}
+{"chart": "0415", "call": "up", "confidence": 53, "reason": "Strong breakout momentum, but upper wicks show some exhaustion", "model": "claude-opus-5-6"}
+{"chart": "0416", "call": "up", "confidence": 55, "reason": "Breakout to new highs after consolidation with higher lows", "model": "claude-opus-5-6"}
+{"chart": "0417", "call": "down", "confidence": 56, "reason": "Strong bearish candle breaks to new lows in a downtrend", "model": "claude-opus-5-6"}
+{"chart": "0418", "call": "down", "confidence": 53, "reason": "Lower highs after sharp selloff, weak bounce near the lows", "model": "claude-opus-5-6"}
+{"chart": "0419", "call": "up", "confidence": 53, "reason": "Recovery from low with higher lows, pressing recent highs", "model": "claude-opus-5-6"}
+{"chart": "0420", "call": "up", "confidence": 51, "reason": "Broad uptrend with higher lows, but repeated rejection at highs", "model": "claude-opus-5-6"}
+{"chart": "0421", "call": "up", "confidence": 52, "reason": "Sharp selloff into prior swing low; long lower wick hints at a bounce", "model": "claude-opus-5-6"}
+{"chart": "0422", "call": "down", "confidence": 54, "reason": "Violent breakdown followed by weak consolidation near the lows", "model": "claude-opus-5-6"}
+{"chart": "0423", "call": "up", "confidence": 54, "reason": "Basing after selloff, with higher highs and a recent upside push", "model": "claude-opus-5-6"}
+{"chart": "0424", "call": "down", "confidence": 54, "reason": "Persistent downtrend with lower highs; range sits near the lows", "model": "claude-opus-5-6"}
+{"chart": "0425", "call": "down", "confidence": 54, "reason": "Topping range with lower high and fresh break toward range lows", "model": "claude-opus-5-6"}
+{"chart": "0426", "call": "up", "confidence": 51, "reason": "Double bottom held and higher lows forming, though the larger trend is down", "model": "claude-opus-5-6"}
+{"chart": "0427", "call": "down", "confidence": 55, "reason": "Range breakdown with strong momentum and only a feeble bounce", "model": "claude-opus-5-6"}
+{"chart": "0428", "call": "down", "confidence": 54, "reason": "Broke below long range support; tiny candles show no real rebound", "model": "claude-opus-5-6"}
+{"chart": "0429", "call": "up", "confidence": 55, "reason": "Steady uptrend with higher lows; last candle rejected lower prices", "model": "claude-opus-5-6"}
+{"chart": "0430", "call": "up", "confidence": 51, "reason": "Strong uptrend pullback, gap up off the low suggests buyers returning", "model": "claude-opus-5-6"}
+{"chart": "0441", "call": "up", "confidence": 54, "reason": "Breakout above the long base with strong recent momentum", "model": "claude-opus-5-6"}
+{"chart": "0442", "call": "up", "confidence": 52, "reason": "Sharp rebound from range low, long lower wick shows buying", "model": "claude-opus-5-6"}
+{"chart": "0443", "call": "down", "confidence": 54, "reason": "Lower highs since the spike, weak bounce after breakdown", "model": "claude-opus-5-6"}
+{"chart": "0444", "call": "down", "confidence": 52, "reason": "Violent breakdown through all support, momentum still strongly negative", "model": "claude-opus-5-6"}
+{"chart": "0445", "call": "up", "confidence": 53, "reason": "Higher lows and push toward range highs", "model": "claude-opus-5-6"}
+{"chart": "0446", "call": "down", "confidence": 54, "reason": "Topping structure with lower highs, bounce rejected near support", "model": "claude-opus-5-6"}
+{"chart": "0447", "call": "up", "confidence": 55, "reason": "Uptrend intact, strong V-shaped recovery from pullback low", "model": "claude-opus-5-6"}
+{"chart": "0448", "call": "down", "confidence": 52, "reason": "Repeated rejection at upper line, lower highs forming", "model": "claude-opus-5-6"}
+{"chart": "0449", "call": "down", "confidence": 53, "reason": "Range drifting lower after rally, lower highs near range bottom", "model": "claude-opus-5-6"}
+{"chart": "0450", "call": "up", "confidence": 51, "reason": "Double bottom near lower line with strong rebound", "model": "claude-opus-5-6"}
+{"chart": "0431", "call": "up", "confidence": 57, "reason": "Strong reversal from capitulation low, making higher highs and higher lows", "model": "claude-opus-5-6"}
+{"chart": "0432", "call": "up", "confidence": 52, "reason": "Strong uptrend, shallow orderly pullback after breakout", "model": "claude-opus-5-6"}
+{"chart": "0433", "call": "up", "confidence": 55, "reason": "Bullish consolidation near highs with rising lows after strong rally", "model": "claude-opus-5-6"}
+{"chart": "0434", "call": "down", "confidence": 55, "reason": "Downtrend with lower highs, breaking below previous swing low", "model": "claude-opus-5-6"}
+{"chart": "0435", "call": "down", "confidence": 52, "reason": "Failed breakout at highs followed by sharp selling toward range support", "model": "claude-opus-5-6"}
+{"chart": "0436", "call": "down", "confidence": 55, "reason": "Persistent selling and breakdown below range support", "model": "claude-opus-5-6"}
+{"chart": "0437", "call": "up", "confidence": 54, "reason": "Strong rebound from dip with long lower wicks, higher lows", "model": "claude-opus-5-6"}
+{"chart": "0438", "call": "down", "confidence": 54, "reason": "Downtrend intact, spike rejected at resistance and fully retraced", "model": "claude-opus-5-6"}
+{"chart": "0439", "call": "down", "confidence": 54, "reason": "Lower highs and lows, weak bounce fading near the lows", "model": "claude-opus-5-6"}
+{"chart": "0440", "call": "up", "confidence": 56, "reason": "Uptrend with tight consolidation just below recent high", "model": "claude-opus-5-6"}
+{"chart": "0451", "call": "up", "confidence": 56, "reason": "Uptrend with tight consolidation just below highs after breakout", "model": "claude-opus-5-6"}
+{"chart": "0452", "call": "down", "confidence": 53, "reason": "Range breakdown with lower lows; bounce still weak", "model": "claude-opus-5-6"}
+{"chart": "0453", "call": "up", "confidence": 51, "reason": "Strong impulse candle off lows, though partially retraced within downtrend", "model": "claude-opus-5-6"}
+{"chart": "0454", "call": "down", "confidence": 55, "reason": "Double top, failed rebound, closing at the recent range low", "model": "claude-opus-5-6"}
+{"chart": "0455", "call": "up", "confidence": 52, "reason": "Strong bullish candle after low rejection suggests oversold rebound", "model": "claude-opus-5-6"}
+{"chart": "0456", "call": "up", "confidence": 55, "reason": "Breakout to new highs in established uptrend", "model": "claude-opus-5-6"}
+{"chart": "0457", "call": "down", "confidence": 53, "reason": "Spike faded, lower highs within a broader downtrend", "model": "claude-opus-5-6"}
+{"chart": "0458", "call": "up", "confidence": 53, "reason": "Higher low and strong momentum breaking above recent swing high", "model": "claude-opus-5-6"}
+{"chart": "0459", "call": "down", "confidence": 51, "reason": "Persistent downtrend, though rebound from lows tempers conviction", "model": "claude-opus-5-6"}
+{"chart": "0460", "call": "up", "confidence": 53, "reason": "Rising structure with higher lows, consolidating near range highs", "model": "claude-opus-5-6"}
+{"chart": "0461", "call": "down", "confidence": 52, "reason": "Downtrend and sharp rejection from bounce high, though near range support", "model": "claude-opus-5-6"}
+{"chart": "0462", "call": "up", "confidence": 54, "reason": "Strong breakout from base, gap filled, momentum toward prior high", "model": "claude-opus-5-6"}
+{"chart": "0463", "call": "down", "confidence": 51, "reason": "Spike into resistance with long upper wick inside wide range", "model": "claude-opus-5-6"}
+{"chart": "0464", "call": "up", "confidence": 55, "reason": "Bullish consolidation after strong surge, higher low and dip buying", "model": "claude-opus-5-6"}
+{"chart": "0465", "call": "up", "confidence": 54, "reason": "Pullback held breakout support and is bouncing within larger uptrend", "model": "claude-opus-5-6"}
+{"chart": "0466", "call": "up", "confidence": 54, "reason": "Strong rally followed by shallow consolidation holding most gains", "model": "claude-opus-5-6"}
+{"chart": "0467", "call": "up", "confidence": 55, "reason": "Impulse off lows, higher lows, tight consolidation near highs", "model": "claude-opus-5-6"}
+{"chart": "0468", "call": "up", "confidence": 52, "reason": "Range support held repeatedly, strong bullish reversal candles", "model": "claude-opus-5-6"}
+{"chart": "0469", "call": "up", "confidence": 54, "reason": "Sharp reversal from lows with tight flag holding gains", "model": "claude-opus-5-6"}
+{"chart": "0470", "call": "up", "confidence": 56, "reason": "Uptrend breaking above consolidation highs with steady higher closes", "model": "claude-opus-5-6"}
+{"chart": "0481", "call": "down", "confidence": 53, "reason": "Broader downtrend, lower highs after rebound stalled at resistance", "model": "claude-opus-5-6"}
+{"chart": "0482", "call": "up", "confidence": 56, "reason": "Strong impulse up followed by tight consolidation near highs", "model": "claude-opus-5-6"}
+{"chart": "0483", "call": "down", "confidence": 53, "reason": "Recent sharp decline with only a weak base near support", "model": "claude-opus-5-6"}
+{"chart": "0484", "call": "down", "confidence": 55, "reason": "Lower highs and weak bounce within a downtrend", "model": "claude-opus-5-6"}
+{"chart": "0485", "call": "up", "confidence": 55, "reason": "Higher highs and higher lows, consolidating after breakout", "model": "claude-opus-5-6"}
+{"chart": "0486", "call": "up", "confidence": 52, "reason": "Recovery uptrend intact, shallow pullback after rejection", "model": "claude-opus-5-6"}
+{"chart": "0487", "call": "up", "confidence": 53, "reason": "Bouncing from a higher low after a deep pullback", "model": "claude-opus-5-6"}
+{"chart": "0488", "call": "down", "confidence": 52, "reason": "Lower highs beneath the peak, momentum fading toward support", "model": "claude-opus-5-6"}
+{"chart": "0489", "call": "down", "confidence": 54, "reason": "Lower high and sharp selloff, weak bounce rejected", "model": "claude-opus-5-6"}
+{"chart": "0490", "call": "down", "confidence": 56, "reason": "Topping pattern broke down with strong bearish last candle", "model": "claude-opus-5-6"}
+{"chart": "0471", "call": "up", "confidence": 53, "reason": "Strong breakout with shallow consolidation near highs; uptrend intact", "model": "claude-opus-5-6"}
+{"chart": "0472", "call": "up", "confidence": 54, "reason": "Sharp recovery from lows, holding a higher consolidation", "model": "claude-opus-5-6"}
+{"chart": "0473", "call": "down", "confidence": 53, "reason": "Lower highs and lows since peak, though lower wicks show buying", "model": "claude-opus-5-6"}
+{"chart": "0474", "call": "up", "confidence": 52, "reason": "Rebound and gap up after failed breakdown to new low", "model": "claude-opus-5-6"}
+{"chart": "0475", "call": "up", "confidence": 55, "reason": "Higher lows since bottom, strong bullish rejection on last candle", "model": "claude-opus-5-6"}
+{"chart": "0476", "call": "up", "confidence": 52, "reason": "Consolidation after strong rally, support holding above prior low", "model": "claude-opus-5-6"}
+{"chart": "0477", "call": "down", "confidence": 54, "reason": "Rejected at resistance, lower highs in broader decline", "model": "claude-opus-5-6"}
+{"chart": "0478", "call": "up", "confidence": 52, "reason": "Uptrend intact, strong bounce candle after sharp pullback", "model": "claude-opus-5-6"}
+{"chart": "0479", "call": "down", "confidence": 55, "reason": "Weak bounce rolled over after steep decline", "model": "claude-opus-5-6"}
+{"chart": "0480", "call": "down", "confidence": 54, "reason": "Range broke lower with strong bearish candle in downtrend", "model": "claude-opus-5-6"}
+{"chart": "0491", "call": "down", "confidence": 53, "reason": "Persistent downtrend with lower highs; support retest looks vulnerable despite small bounce", "model": "claude-opus-5-6"}
+{"chart": "0492", "call": "up", "confidence": 52, "reason": "Sharp rebound from support, then tight consolidation holding most gains", "model": "claude-opus-5-6"}
+{"chart": "0493", "call": "up", "confidence": 53, "reason": "Strong uptrend; pullback is nearing prior consolidation support", "model": "claude-opus-5-6"}
+{"chart": "0494", "call": "down", "confidence": 54, "reason": "Range breakdown with strong bearish momentum, though stretched", "model": "claude-opus-5-6"}
+{"chart": "0495", "call": "up", "confidence": 55, "reason": "Breakout above range resistance with higher lows and shallow pullback", "model": "claude-opus-5-6"}
+{"chart": "0496", "call": "up", "confidence": 52, "reason": "Long lower wick after a steep selloff suggests exhaustion and rebound", "model": "claude-opus-5-6"}
+{"chart": "0497", "call": "up", "confidence": 54, "reason": "Strong bullish candle from range support within a broader uptrend", "model": "claude-opus-5-6"}
+{"chart": "0498", "call": "up", "confidence": 55, "reason": "Repeated support near range lows held; double bottom bounce underway", "model": "claude-opus-5-6"}
+{"chart": "0499", "call": "up", "confidence": 56, "reason": "Higher highs and higher lows, with strong close at recovery high", "model": "claude-opus-5-6"}
+{"chart": "0500", "call": "up", "confidence": 54, "reason": "Sharp dip recovered, tight consolidation drifting higher, with higher lows", "model": "claude-opus-5-6"}
+{"chart": "0501", "call": "down", "confidence": 52, "reason": "Lower high after rebound, last candle rejects range top with strong red body", "model": "claude-opus-5-6"}
+{"chart": "0502", "call": "up", "confidence": 51, "reason": "Double-bottom style hold near lows with higher closes recovering", "model": "claude-opus-5-6"}
+{"chart": "0503", "call": "up", "confidence": 51, "reason": "Sharp rebound from lows, buyers returned after deep pullback", "model": "claude-opus-5-6"}
+{"chart": "0504", "call": "down", "confidence": 52, "reason": "Rejected again at upper line resistance, two strong red candles", "model": "claude-opus-5-6"}
+{"chart": "0505", "call": "up", "confidence": 52, "reason": "Higher lows since spike down, tight consolidation near range top", "model": "claude-opus-5-6"}
+{"chart": "0506", "call": "down", "confidence": 53, "reason": "Repeated failures at resistance, drifting lower with gap below", "model": "claude-opus-5-6"}
+{"chart": "0507", "call": "down", "confidence": 52, "reason": "Downtrend with lower highs, weak bounce after breakdown", "model": "claude-opus-5-6"}
+{"chart": "0508", "call": "up", "confidence": 54, "reason": "Breakout to new highs, tight consolidation holding gains", "model": "claude-opus-5-6"}
+{"chart": "0509", "call": "down", "confidence": 54, "reason": "Range breakdown with strong selling, bounce still below broken support", "model": "claude-opus-5-6"}
+{"chart": "0510", "call": "down", "confidence": 53, "reason": "Persistent downtrend, weak bounce stalling below prior lower high", "model": "claude-opus-5-6"}
+{"chart": "0511", "call": "up", "confidence": 52, "reason": "Sharp drop into prior support zone; bounce slightly favoured", "model": "claude-opus-5-6"}
+{"chart": "0512", "call": "up", "confidence": 52, "reason": "Higher lows since the bottom and strong recent rebound", "model": "claude-opus-5-6"}
+{"chart": "0513", "call": "up", "confidence": 55, "reason": "Breakout above base after failed low, momentum rising", "model": "claude-opus-5-6"}
+{"chart": "0514", "call": "down", "confidence": 54, "reason": "Sharp selloff from lower high, weak consolidation without bounce", "model": "claude-opus-5-6"}
+{"chart": "0515", "call": "up", "confidence": 53, "reason": "Gradual higher lows, pressing toward top of range", "model": "claude-opus-5-6"}
+{"chart": "0516", "call": "up", "confidence": 53, "reason": "Uptrend breakout to new highs, though last candle shows rejection wick", "model": "claude-opus-5-6"}
+{"chart": "0517", "call": "down", "confidence": 55, "reason": "Weak consolidation after decline, repeated failures near upper line", "model": "claude-opus-5-6"}
+{"chart": "0518", "call": "down", "confidence": 54, "reason": "Fresh breakdown to new lows with persistent lower highs", "model": "claude-opus-5-6"}
+{"chart": "0519", "call": "up", "confidence": 55, "reason": "Strong steady uptrend with shallow consolidation near highs", "model": "claude-opus-5-6"}
+{"chart": "0520", "call": "up", "confidence": 55, "reason": "Bullish consolidation near highs after strong rally, support holding", "model": "claude-opus-5-6"}
+{"chart": "0521", "call": "up", "confidence": 53, "reason": "Strong bounce from range support within a broader uptrend", "model": "claude-opus-5-6"}
+{"chart": "0522", "call": "up", "confidence": 55, "reason": "Higher lows and strong last candle pressing recent highs", "model": "claude-opus-5-6"}
+{"chart": "0523", "call": "down", "confidence": 52, "reason": "Lower lows after sharp selloff; weak rebound meeting resistance", "model": "claude-opus-5-6"}
+{"chart": "0524", "call": "down", "confidence": 53, "reason": "Lower highs since peak; weak bounce after breakdown", "model": "claude-opus-5-6"}
+{"chart": "0525", "call": "up", "confidence": 54, "reason": "Gap up from repeated support, with dip bought", "model": "claude-opus-5-6"}
+{"chart": "0526", "call": "down", "confidence": 53, "reason": "Lower highs and renewed selling toward support", "model": "claude-opus-5-6"}
+{"chart": "0527", "call": "up", "confidence": 52, "reason": "Uptrend intact, though sharp rejection at the high", "model": "claude-opus-5-6"}
+{"chart": "0528", "call": "up", "confidence": 55, "reason": "Steady uptrend with higher lows and shallow consolidation", "model": "claude-opus-5-6"}
+{"chart": "0529", "call": "down", "confidence": 51, "reason": "Repeated rejection near upper range; momentum fading", "model": "claude-opus-5-6"}
+{"chart": "0530", "call": "down", "confidence": 51, "reason": "Range-bound with upper spike rejected; closer to mean reversion", "model": "claude-opus-5-6"}
+{"chart": "0531", "call": "up", "confidence": 55, "reason": "Strong V-shaped rebound within larger uptrend, breaking recent lower highs", "model": "claude-opus-5-6"}
+{"chart": "0532", "call": "up", "confidence": 55, "reason": "Powerful breakout from base, shallow consolidation near highs", "model": "claude-opus-5-6"}
+{"chart": "0533", "call": "down", "confidence": 55, "reason": "Weak range after sharp decline, repeated rejection below upper line", "model": "claude-opus-5-6"}
+{"chart": "0534", "call": "up", "confidence": 53, "reason": "Strong rally holding gains in a tight consolidation", "model": "claude-opus-5-6"}
+{"chart": "0535", "call": "down", "confidence": 54, "reason": "Sharp reversal from highs with fresh strong bearish candle", "model": "claude-opus-5-6"}
+{"chart": "0536", "call": "up", "confidence": 51, "reason": "Higher lows inside range, though upper line has rejected price", "model": "claude-opus-5-6"}
+{"chart": "0537", "call": "up", "confidence": 54, "reason": "Uptrend with higher lows and steady recovery from sharp dip", "model": "claude-opus-5-6"}
+{"chart": "0538", "call": "down", "confidence": 55, "reason": "Persistent downtrend, weak consolidation at the lows", "model": "claude-opus-5-6"}
+{"chart": "0539", "call": "down", "confidence": 51, "reason": "Double rejection at highs, momentum fading into range support", "model": "claude-opus-5-6"}
+{"chart": "0540", "call": "down", "confidence": 55, "reason": "Downtrend breakdown followed by weak bear flag rolling over", "model": "claude-opus-5-6"}
+{"chart": "0551", "call": "down", "confidence": 54, "reason": "Strong downtrend; bounce stalling below broken support", "model": "claude-opus-5-6"}
+{"chart": "0552", "call": "down", "confidence": 55, "reason": "Lower highs, long upper wick rejected, sellers in control", "model": "claude-opus-5-6"}
+{"chart": "0553", "call": "down", "confidence": 53, "reason": "Strong bearish close at range low within a downtrend", "model": "claude-opus-5-6"}
+{"chart": "0554", "call": "up", "confidence": 55, "reason": "Tight consolidation after strong rally, highs creeping upward", "model": "claude-opus-5-6"}
+{"chart": "0555", "call": "up", "confidence": 54, "reason": "Strong V-shaped recovery with momentum, only a small pullback", "model": "claude-opus-5-6"}
+{"chart": "0556", "call": "up", "confidence": 54, "reason": "Rejected range low with strong bullish candle", "model": "claude-opus-5-6"}
+{"chart": "0557", "call": "up", "confidence": 53, "reason": "Strong bullish surge from repeatedly defended support", "model": "claude-opus-5-6"}
+{"chart": "0558", "call": "down", "confidence": 53, "reason": "Downtrend from peak; bounce rejected under prior support", "model": "claude-opus-5-6"}
+{"chart": "0559", "call": "down", "confidence": 55, "reason": "Range breakdown with weak bounce, bearish trend continuing", "model": "claude-opus-5-6"}
+{"chart": "0560", "call": "up", "confidence": 53, "reason": "Sharp rebound from low, holding gains in consolidation", "model": "claude-opus-5-6"}
+{"chart": "0541", "call": "up", "confidence": 54, "reason": "Strong bounce from base with higher closes, though larger downtrend remains", "model": "claude-opus-5-6"}
+{"chart": "0542", "call": "down", "confidence": 54, "reason": "Lower highs and failed rebound; price is heading back to recent low", "model": "claude-opus-5-6"}
+{"chart": "0543", "call": "down", "confidence": 55, "reason": "Persistent downtrend with fresh breakdown; bounce faces overhead resistance", "model": "claude-opus-5-6"}
+{"chart": "0544", "call": "up", "confidence": 54, "reason": "Strong impulse off higher lows, consolidating near the highs", "model": "claude-opus-5-6"}
+{"chart": "0545", "call": "up", "confidence": 55, "reason": "Breakout above range with shallow consolidation near highs", "model": "claude-opus-5-6"}
+{"chart": "0546", "call": "down", "confidence": 52, "reason": "Repeated rejection near highs and a weak last candle in volatile range", "model": "claude-opus-5-6"}
+{"chart": "0547", "call": "up", "confidence": 53, "reason": "Uptrend intact, breaking above long consolidation with small pullback", "model": "claude-opus-5-6"}
+{"chart": "0548", "call": "down", "confidence": 54, "reason": "Sharp reversal from high followed by weak sideways consolidation", "model": "claude-opus-5-6"}
+{"chart": "0549", "call": "up", "confidence": 56, "reason": "Large bullish candle breaks recent range highs after basing", "model": "claude-opus-5-6"}
+{"chart": "0550", "call": "down", "confidence": 53, "reason": "Topping range broke sharply; weak bounce is fading near support", "model": "claude-opus-5-6"}
+{"chart": "0561", "call": "down", "confidence": 53, "reason": "Sharp selloff from the top, only a weak bounce so far", "model": "claude-opus-5-6"}
+{"chart": "0562", "call": "down", "confidence": 54, "reason": "Strong bearish momentum with consecutive red candles toward range support", "model": "claude-opus-5-6"}
+{"chart": "0563", "call": "up", "confidence": 52, "reason": "Strong uptrend, pullback reaching prior consolidation support", "model": "claude-opus-5-6"}
+{"chart": "0564", "call": "up", "confidence": 54, "reason": "Sharp rejection of lows with a strong bullish recovery candle", "model": "claude-opus-5-6"}
+{"chart": "0565", "call": "down", "confidence": 54, "reason": "Persistent lower highs and a fresh break to new lows", "model": "claude-opus-5-6"}
+{"chart": "0566", "call": "up", "confidence": 56, "reason": "Higher lows and strong breakout momentum above recent swing high", "model": "claude-opus-5-6"}
+{"chart": "0567", "call": "up", "confidence": 52, "reason": "Higher low followed by strong bullish impulse inside the range", "model": "claude-opus-5-6"}
+{"chart": "0568", "call": "down", "confidence": 53, "reason": "Range breakdown with heavy momentum; bounce looks corrective", "model": "claude-opus-5-6"}
+{"chart": "0569", "call": "up", "confidence": 56, "reason": "Recovery uptrend, consolidation holding support with higher lows", "model": "claude-opus-5-6"}
+{"chart": "0570", "call": "up", "confidence": 52, "reason": "Gradual higher lows since bottom, consolidating in upper range", "model": "claude-opus-5-6"}
+{"chart": "0571", "call": "up", "confidence": 52, "reason": "Strong breakout above long range, shallow consolidation near highs", "model": "claude-opus-5-6"}
+{"chart": "0572", "call": "up", "confidence": 53, "reason": "Strong stair-step uptrend; mild pullback resembles earlier pauses before continuation", "model": "claude-opus-5-6"}
+{"chart": "0573", "call": "up", "confidence": 56, "reason": "Powerful impulse holding gains and pushing to new local highs", "model": "claude-opus-5-6"}
+{"chart": "0574", "call": "down", "confidence": 52, "reason": "Clear downtrend with lower highs; bounce looks corrective", "model": "claude-opus-5-6"}
+{"chart": "0575", "call": "down", "confidence": 53, "reason": "Lower highs since spike, sellers rejecting rallies, recent low wick", "model": "claude-opus-5-6"}
+{"chart": "0576", "call": "up", "confidence": 52, "reason": "Recovering from flush low with higher closes inside upper range", "model": "claude-opus-5-6"}
+{"chart": "0577", "call": "up", "confidence": 55, "reason": "Steady uptrend with higher lows, consolidating near highs", "model": "claude-opus-5-6"}
+{"chart": "0578", "call": "down", "confidence": 54, "reason": "Downtrend making new lows after failed bounce", "model": "claude-opus-5-6"}
+{"chart": "0579", "call": "up", "confidence": 54, "reason": "Uptrend with higher highs; pullback holding above prior breakout area", "model": "claude-opus-5-6"}
+{"chart": "0580", "call": "up", "confidence": 53, "reason": "Strong bullish candle off support, breaking recent range highs", "model": "claude-opus-5-6"}
+{"chart": "0581", "call": "down", "confidence": 55, "reason": "Strong downtrend with weak consolidation near the lows", "model": "claude-opus-5-6"}
+{"chart": "0582", "call": "up", "confidence": 52, "reason": "Higher lows since the gap-down recovery, mild upward drift", "model": "claude-opus-5-6"}
+{"chart": "0583", "call": "up", "confidence": 52, "reason": "Rebound from low holding in tight consolidation", "model": "claude-opus-5-6"}
+{"chart": "0584", "call": "up", "confidence": 55, "reason": "Uptrend with higher lows, consolidating just below resistance", "model": "claude-opus-5-6"}
+{"chart": "0585", "call": "up", "confidence": 56, "reason": "Base formed, breakout holding in a tight flag", "model": "claude-opus-5-6"}
+{"chart": "0586", "call": "up", "confidence": 53, "reason": "Strong rally followed by a shallow pullback", "model": "claude-opus-5-6"}
+{"chart": "0587", "call": "down", "confidence": 53, "reason": "Range breakdown with lower highs and weak bounce", "model": "claude-opus-5-6"}
+{"chart": "0588", "call": "down", "confidence": 54, "reason": "Lower highs after double top, pressing on support", "model": "claude-opus-5-6"}
+{"chart": "0589", "call": "down", "confidence": 53, "reason": "Sharp rejection from recovery high broke short-term momentum", "model": "claude-opus-5-6"}
+{"chart": "0590", "call": "up", "confidence": 57, "reason": "Steady uptrend with fresh breakout to new highs", "model": "claude-opus-5-6"}
+{"chart": "0591", "call": "down", "confidence": 53, "reason": "Failed breakout and sharp selloff to range lows; momentum still weak", "model": "claude-opus-5-6"}
+{"chart": "0592", "call": "down", "confidence": 52, "reason": "Lower highs and break of range support; bounce looks corrective", "model": "claude-opus-5-6"}
+{"chart": "0593", "call": "up", "confidence": 55, "reason": "Strong uptrend, breakout to new highs after consolidation", "model": "claude-opus-5-6"}
+{"chart": "0594", "call": "down", "confidence": 54, "reason": "Persistent lower highs and lower lows, drifting toward old base", "model": "claude-opus-5-6"}
+{"chart": "0595", "call": "up", "confidence": 54, "reason": "Strong steady recovery from the low, back inside prior range", "model": "claude-opus-5-6"}
+{"chart": "0596", "call": "up", "confidence": 53, "reason": "Rebound from support with strong bullish last candle", "model": "claude-opus-5-6"}
+{"chart": "0597", "call": "up", "confidence": 55, "reason": "Uptrend intact, shallow pullback consolidating above breakout zone", "model": "claude-opus-5-6"}
+{"chart": "0598", "call": "down", "confidence": 54, "reason": "Lower highs and large bearish candle rejecting the bounce", "model": "claude-opus-5-6"}
+{"chart": "0599", "call": "up", "confidence": 51, "reason": "Basing above support with recent higher push, though trend is weak", "model": "claude-opus-5-6"}
+{"chart": "0600", "call": "up", "confidence": 54, "reason": "Higher lows since the spike low, recovering toward range top", "model": "claude-opus-5-6"}

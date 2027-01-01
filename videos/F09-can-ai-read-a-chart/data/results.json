@@ -1,0 +1,45 @@
+{
+ "n": 500,
+ "right": 247,
+ "share": 49.4,
+ "p_two_sided": 0.8231,
+ "calls_up": 56.2,
+ "always_up": 50.4,
+ "with_last_20_candles": 50.8,
+ "against_last_20_candles": 49.2,
+ "claude_follows_drift": 76.6,
+ "mean_confidence": 53.5,
+ "by_symbol": {
+  "EURUSD": [
+   167,
+   50.3
+  ],
+  "GBPUSD": [
+   167,
+   46.7
+  ],
+  "XAUUSD": [
+   166,
+   51.2
+  ]
+ },
+ "by_confidence": {
+  "50-54": [
+   366,
+   50.5
+  ],
+  "55-59": [
+   134,
+   46.3
+  ]
+ },
+ "pf_after_costs": 0.931,
+ "mirror_consistent": [
+  46,
+  50
+ ],
+ "repeat_consistent": [
+  45,
+  50
+ ]
+}
